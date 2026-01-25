@@ -1,49 +1,62 @@
+'use client'
+
+import Image from 'next/image';
+import { useTranslations } from 'next-intl';
+
 export default function Products() {
+    const t = useTranslations('Products');
     const products = [
         {
-            name: "Gutter Liners",
-            description: "Heavy-duty, UV-resistant plastic liners to waterproof aging gutters.",
-            image: "https://via.placeholder.com/400x300/1e3a8a/e0f2fe?text=Gutter+Liner",
+            name: t('GutterLinersName'),
+            description: t('GutterLinersDescription'),
+            // Seed: 'drainage' for water management vibe
+            image: "https://picsum.photos/seed/drainage/400/300",
         },
         {
-            name: "Roof Underlays",
-            description: "Breathable yet waterproof membranes for pitched roofing protection.",
-            image: "https://via.placeholder.com/400x300/172554/f0f9ff?text=Roof+Membrane",
+            name: t('RoofUnderlaysName'),
+            description: t('RoofUnderlaysDescription'),
+            // Seed: 'roofing'
+            image: "https://picsum.photos/seed/roofing/400/300",
         },
         {
-            name: "Damp Proof Membranes",
-            description: "Thick, puncture-resistant polyethylene for foundation moisture protection.",
-            image: "https://via.placeholder.com/400x300/1d4ed8/eff6ff?text=DPM",
+            name: t('DampProofMembranesName'),
+            description: t('DampProofMembranesDescription'),
+            // Seed: 'foundation' or 'concrete'
+            image: "https://picsum.photos/seed/foundation/400/300",
         },
         {
-            name: "Facade Foils",
-            description: "UV-stable colored foils for cladding and window profile wrapping.",
-            image: "https://via.placeholder.com/400x300/2563eb/eff6ff?text=Facade+Foil",
+            name: t('FacadeFoilsName'),
+            description: t('FacadeFoilsDescription'),
+            // Seed: 'facade' or 'architecture'
+            image: "https://picsum.photos/seed/facade/400/300",
         },
         {
-            name: "Pond & Geo Liners",
-            description: "Industrial-grade waterproofing for reservoirs and water management.",
-            image: "https://via.placeholder.com/400x300/3b82f6/eff6ff?text=Geo+Liner",
+            name: t('PondGeoLinersName'),
+            description: t('PondGeoLinersDescription'),
+            // Seed: 'pool' or 'pond'
+            image: "https://picsum.photos/seed/pool/400/300",
         },
         {
-            name: "Vapor Barriers",
-            description: "High-performance air and vapor control layers for insulation systems.",
-            image: "https://via.placeholder.com/400x300/60a5fa/eff6ff?text=Vapor+Barrier",
+            name: t('VaporBarriersName'),
+            description: t('VaporBarriersDescription'),
+            // Seed: 'plastic' or 'foil'
+            image: "https://picsum.photos/seed/foil/400/300",
         }
     ];
 
     return (
         <section id="products" className="bg-slate-50 py-32">
             <div className="container mx-auto px-4 text-center">
-                <h2 className="text-4xl md:text-5xl font-bold text-slate-900 mb-20">Construction & Waterproofing</h2>
+                <h2 className="text-4xl md:text-5xl font-bold text-slate-900 mb-20">{t('MainTitle')}</h2>
                 <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
                     {products.map((product, index) => (
-                        <div key={index} className="group bg-white rounded-[2rem] p-6 h-full border border-slate-100
-            hover:-translate-y-2 hover:shadow-xl transition-all duration-300 ease-in-out cursor-default">
+                        <div key={index} className="group bg-white rounded-[2rem] p-6 h-full border border-slate-100 hover:-translate-y-2 hover:shadow-xl transition-all duration-300 ease-in-out cursor-default">
                             <div className="overflow-hidden rounded-2xl mb-6">
-                                <img
+                                <Image
                                     src={product.image}
                                     alt={product.name}
+                                    width={400}
+                                    height={300}
                                     className="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500"
                                 />
                             </div>

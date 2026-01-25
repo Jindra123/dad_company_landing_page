@@ -1,0 +1,102 @@
+{
+  "HomePage": {
+    "title": "Ahoj!"
+  },
+  "Header": {
+    "Language": "Jazyk",
+    "Badesa": "Badesa",
+    "About": "O nás",
+    "Industries": "Průmysl",
+    "Products": "Produkty",
+    "Process": "Proces",
+    "GetAQuote": "Získat nabídku",
+    "Quote": "Nabídka"
+  },
+  "About": {
+    "WhoWeAre": "Kdo jsme",
+    "PrecisionManufacturing": "Precizní výroba od roku 1985",
+    "Paragraph1": "FoilCo je předním inovátorem v průmyslu výroby fólií, zaměřeným na výrobu vysoce kvalitních a všestranných fóliových řešení pro širokou škálu aplikací. S desetiletími zkušeností se pyšníme naším závazkem k excelenci, udržitelným praktikám a spokojenosti zákazníků.",
+    "Paragraph2": "Úzce spolupracujeme s našimi klienty, abychom porozuměli jejich jedinečným požadavkům, nabízíme řešení na míru a odborné poradenství. Od průmyslových aplikací po specializované obaly, FoilCo je váš důvěryhodný partner pro všechny potřeby fólií."
+  },
+  "Contact": {
+    "Eyebrow": "Spojte se s námi",
+    "Title": "Kontaktujte nás",
+    "Description": "Jste připraveni začít svůj projekt? Ať už potřebujete řešení na míru nebo se jen chcete pozdravit, jsme tu, abychom vám pomohli.",
+    "EmailUs": "Napište nám",
+    "CallUs": "Zavolejte nám",
+    "VisitUs": "Navštivte nás",
+    "EmailAction": "Poslat e-mail",
+    "CallAction": "Zavolat",
+    "MapAction": "Zobrazit na mapě"
+  },
+  "Hero": {
+    "Since": "2025",
+    "TitlePart1": "Vysoce kvalitní fólie pro",
+    "TitlePart2": "každou potřebu",
+    "Description": "Inovujeme s precizností, dodáváme excelenci v každém listu. Navrženo pro budoucnost průmyslu.",
+    "ExploreProducts": "Prozkoumejte produkty",
+    "GetAQuote": "Získat nabídku"
+  },
+  "Industries": {
+    "Versatility": "VŠESTRANNOST",
+    "Headline": "Podpora inovací napříč odvětvími.",
+    "Description": "Naše pokročilá fóliová řešení jsou navržena tak, aby splňovala náročné požadavky různých průmyslových odvětví.",
+    "ElectronicsTitle": "Elektronika",
+    "ElectronicsDescription": "Přesné fólie pro desky plošných spojů a vodivé aplikace.",
+    "AutomotiveTitle": "Automobilový průmysl",
+    "AutomotiveDescription": "Lehké a odolné fólie pro součásti vozidel.",
+    "ConstructionTitle": "Stavebnictví",
+    "ConstructionDescription": "Ochranné a izolační fólie pro moderní architekturu.",
+    "PackagingTitle": "Obaly",
+    "PackagingDescription": "Potravinářské a vysoce bariérové fólie pro spotřební zboží.",
+    "AerospaceTitle": "Letectví a kosmonautika",
+    "AerospaceDescription": "Pokročilé fólie pro vysoce výkonné letecké a kosmické aplikace."
+  },
+  "Process": {
+    "ProcessWorkflow": "Náš procesní workflow",
+    "MainTitle": "Výrobní proces",
+    "PolymerSelectionTitle": "Výběr polymeru",
+    "PolymerSelectionDescription": "Získáváme vysoce kvalitní granule PVC, PE a UV-stabilizované granule, abychom zajistili odolnost proti drsným povětrnostním vlivům.",
+    "PolymerSelectionImageAlt": "Plastové granule",
+    "ExtrusionMeltingTitle": "Extruze a tavení",
+    "ExtrusionMeltingDescription": "Granule jsou taveny a homogenizovány při přesných teplotách předtím, než jsou protlačeny speciální matricí.",
+    "ExtrusionMeltingImageAlt": "Proces extruze",
+    "CalenderingFormingTitle": "Kalendrování a formování",
+    "CalenderingFormingDescription": "Roztavený plast prochází válci, aby se dosáhlo přesné tloušťky a pružnosti potřebné pro okapy.",
+    "CalenderingFormingImageAlt": "Kalendrovací válce",
+    "UVStabilizationTreatmentTitle": "UV stabilizace a ošetření",
+    "UVStabilizationTreatmentDescription": "Jsou aplikovány ochranné nátěry, aby se zabránilo křehkosti a zajistil výkon 20+ let ve venkovním prostředí.",
+    "UVStabilizationTreatmentImageAlt": "UV ochrana",
+    "PrecisionSlittingTitle": "Přesné řezání",
+    "PrecisionSlittingDescription": "Hlavní role jsou nařezány na specifické šířky (např. 330 mm pro okapy) a zabaleny pro instalaci.",
+    "PrecisionSlittingImageAlt": "Řezací stroj"
+  },
+  "Products": {
+    "MainTitle": "Stavebnictví a hydroizolace",
+    "GutterLinersName": "Okapové vložky",
+    "GutterLinersDescription": "Vysoce odolné plastové vložky odolné proti UV záření pro hydroizolaci stárnoucích okapů.",
+    "RoofUnderlaysName": "Podstřešní fólie",
+    "RoofUnderlaysDescription": "Prodyšné a přitom vodotěsné membrány pro ochranu šikmých střech.",
+    "DampProofMembranesName": "Hydroizolační membrány",
+    "DampProofMembranesDescription": "Silný, odolný proti propíchnutí polyethylen pro ochranu základů před vlhkostí.",
+    "FacadeFoilsName": "Fasádní fólie",
+    "FacadeFoilsDescription": "UV stabilní barevné fólie pro obklady a ovíjení okenních profilů.",
+    "PondGeoLinersName": "Fólie pro jezírka a geotextilie",
+    "PondGeoLinersDescription": "Průmyslová hydroizolace pro nádrže a hospodaření s vodou.",
+    "VaporBarriersName": "Parozábrany",
+    "VaporBarriersDescription": "Vysoce výkonné vrstvy pro kontrolu vzduchu a páry pro izolační systémy."
+  },
+  "Sustainability": {
+    "Eyebrow": "Ekologicky šetrná výroba",
+    "MainTitle": "Udržitelnost v číslech",
+    "Description": "Jsme odhodláni snižovat naši uhlíkovou stopu prostřednictvím inovací a přísných recyklačních standardů.",
+    "RecyclingRate": "Míra recyklace",
+    "RecyclableMaterials": "Použité recyklovatelné materiály",
+    "EfficiencyIncrease": "Meziroční růst efektivity",
+    "WaterUsage": "Spotřeba vody",
+    "ISOCertified": "Certifikace ISO 9001"
+  },
+  "Footer": {
+    "Copyright": "Badesa s.r.o. Všechna práva vyhrazena."
+  }
+}

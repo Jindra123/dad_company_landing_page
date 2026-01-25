@@ -1,0 +1,102 @@
+{
+  "HomePage": {
+    "title": "Hello world!"
+  },
+  "Header": {
+    "Language": "Language",
+    "Badesa": "Badesa",
+    "About": "About",
+    "Industries": "Industries",
+    "Products": "Products",
+    "Process": "Process",
+    "GetAQuote": "Get a Quote",
+    "Quote": "Quote"
+  },
+  "About": {
+    "WhoWeAre": "Who We Are",
+    "PrecisionManufacturing": "Precision Manufacturing since 1985",
+    "Paragraph1": "FoilCo is a leading innovator in the foil manufacturing industry, dedicated to producing high-quality and versatile foil solutions for a wide range of applications. With decades of experience, we pride ourselves on our commitment to excellence, sustainable practices, and customer satisfaction.",
+    "Paragraph2": "We work closely with our clients to understand their unique requirements, offering tailored solutions and expert advice. From industrial uses to specialized packaging, FoilCo is your trusted partner for all foil needs."
+  },
+  "Contact": {
+    "Eyebrow": "Get in Touch",
+    "Title": "Contact Us",
+    "Description": "Ready to start your project? Whether you need a custom solution or just want to say hello, we are here to help.",
+    "EmailUs": "Email Us",
+    "CallUs": "Call Us",
+    "VisitUs": "Visit Us",
+    "EmailAction": "Send an email",
+    "CallAction": "Call now",
+    "MapAction": "Get directions"
+  },
+  "Hero": {
+    "Since": "2025",
+    "TitlePart1": "High-Quality Foils for",
+    "TitlePart2": "Every Need",
+    "Description": "Innovating with precision, delivering excellence in every sheet. Engineered for the future of industry.",
+    "ExploreProducts": "Explore Products",
+    "GetAQuote": "Get a Quote"
+  },
+  "Industries": {
+    "Versatility": "VERSATILITY",
+    "Headline": "Powering Innovation Across Sectors.",
+    "Description": "Our advanced foil solutions are engineered to meet the demanding requirements of diverse industries.",
+    "ElectronicsTitle": "Electronics",
+    "ElectronicsDescription": "Precision foils for PCBs and conductive applications.",
+    "AutomotiveTitle": "Automotive",
+    "AutomotiveDescription": "Lightweight and durable foils for vehicle components.",
+    "ConstructionTitle": "Construction",
+    "ConstructionDescription": "Protective and insulating foils for modern architecture.",
+    "PackagingTitle": "Packaging",
+    "PackagingDescription": "Food-safe and high-barrier foils for consumer goods.",
+    "AerospaceTitle": "Aerospace",
+    "AerospaceDescription": "Advanced foils for high-performance aerospace applications."
+  },
+  "Process": {
+    "ProcessWorkflow": "Our Process Workflow",
+    "MainTitle": "The Manufacturing Process",
+    "PolymerSelectionTitle": "Polymer Selection",
+    "PolymerSelectionDescription": "We source high-grade PVC, PE, and UV-stabilized granules to ensure durability against harsh weather.",
+    "PolymerSelectionImageAlt": "Plastic granules",
+    "ExtrusionMeltingTitle": "Extrusion & Melting",
+    "ExtrusionMeltingDescription": "Granules are melted and homogenized at precise temperatures before being pushed through a specialized die.",
+    "ExtrusionMeltingImageAlt": "Extrusion process",
+    "CalenderingFormingTitle": "Calendering & Forming",
+    "CalenderingFormingDescription": "The molten plastic is passed through rollers to achieve the exact thickness and flexibility required for gutters.",
+    "CalenderingFormingImageAlt": "Calendering rollers",
+    "UVStabilizationTreatmentTitle": "UV Stabilization & Treatment",
+    "UVStabilizationTreatmentDescription": "Protective coatings are applied to prevent brittleness and ensuring 20+ years of outdoor performance.",
+    "UVStabilizationTreatmentImageAlt": "UV protection",
+    "PrecisionSlittingTitle": "Precision Slitting",
+    "PrecisionSlittingDescription": "Master rolls are slit into specific widths (e.g., 330mm for gutters) and packaged for installation.",
+    "PrecisionSlittingImageAlt": "Slitting machine"
+  },
+  "Products": {
+    "MainTitle": "Construction & Waterproofing",
+    "GutterLinersName": "Gutter Liners",
+    "GutterLinersDescription": "Heavy-duty, UV-resistant plastic liners to waterproof aging gutters.",
+    "RoofUnderlaysName": "Roof Underlays",
+    "RoofUnderlaysDescription": "Breathable yet waterproof membranes for pitched roofing protection.",
+    "DampProofMembranesName": "Damp Proof Membranes",
+    "DampProofMembranesDescription": "Thick, puncture-resistant polyethylene for foundation moisture protection.",
+    "FacadeFoilsName": "Facade Foils",
+    "FacadeFoilsDescription": "UV-stable colored foils for cladding and window profile wrapping.",
+    "PondGeoLinersName": "Pond & Geo Liners",
+    "PondGeoLinersDescription": "Industrial-grade waterproofing for reservoirs and water management.",
+    "VaporBarriersName": "Vapor Barriers",
+    "VaporBarriersDescription": "High-performance air and vapor control layers for insulation systems."
+  },
+  "Sustainability": {
+    "Eyebrow": "Eco-Conscious Manufacturing",
+    "MainTitle": "Sustainability by the Numbers",
+    "Description": "We are committed to reducing our carbon footprint through innovation and rigorous recycling standards.",
+    "RecyclingRate": "Recycling Rate",
+    "RecyclableMaterials": "Recyclable Materials Used",
+    "EfficiencyIncrease": "Efficiency Increase YoY",
+    "WaterUsage": "Water Usage",
+    "ISOCertified": "ISO 9001 Certified"
+  },
+  "Footer": {
+    "Copyright": "Badesa s.r.o. All rights reserved."
+  }
+}
