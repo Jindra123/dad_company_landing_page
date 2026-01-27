@@ -14,7 +14,7 @@ const manrope = Manrope({
 });
 
 export const metadata: Metadata = {
-    title: "FoilCo",
+    title: "Badesa Precision Manufacturing | Foils",
     description: "High-Quality Foils",
 };
 
