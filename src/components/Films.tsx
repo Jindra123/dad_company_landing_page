@@ -25,8 +25,11 @@ export default function Films() {
                     {segments.map((segment, index) => (
                         <Reveal key={segment.key} delay={index * 0.1} className="h-full">
                             <article className="group flex h-full flex-col overflow-hidden rounded-3xl border border-slate-200 bg-white transition-all duration-300 motion-safe:hover:-translate-y-1.5 hover:border-film-200 hover:shadow-xl hover:shadow-film-900/10">
-                                <div className={`relative h-48 overflow-hidden ${segment.surface}`} aria-hidden="true">
-                                    <div className="peel-cover film absolute inset-0" />
+                                <div className={`peel peel-card relative h-48 overflow-hidden ${segment.surface}`} aria-hidden="true">
+                                    <div className="peel-film film absolute inset-0" />
+                                    <div className="peel-corner absolute right-0 top-0 drop-shadow-[-8px_10px_10px_rgba(10,18,34,0.3)]">
+                                        <div className="film-back h-full w-full rounded-bl-xl [clip-path:polygon(0_0,100%_100%,0_100%)]" />
+                                    </div>
                                     <span className="absolute left-5 top-5 flex h-9 w-9 items-center justify-center rounded-full bg-white text-sm font-extrabold text-ink shadow-md">
                                         0{index + 1}
                                     </span>

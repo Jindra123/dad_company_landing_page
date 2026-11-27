@@ -101,39 +101,46 @@
   transform: scaleX(1);
 }
 
-/* Odhrnutí fólie na kartách */
-.peel-cover {
-  clip-path: polygon(0% 0%, 46% 0%, 74% 100%, 74% 100%, 0% 100%);
-}
-
-.js .reveal .peel-cover {
-  clip-path: polygon(0% 0%, 100% 0%, 100% 0%, 100% 100%, 0% 100%);
-  transition: clip-path 1.1s cubic-bezier(0.22, 1, 0.36, 1) calc(var(--d, 0s) + 0.3s);
-}
-
-.js .reveal.is-visible .peel-cover {
-  clip-path: polygon(0% 0%, 46% 0%, 74% 100%, 74% 100%, 0% 100%);
-}
-
-/* Odlepující se roh v úvodu: délka odlepení je v proměnné --peel */
+/* ------------------------------------------------------------------ */
+/* Odlepení fólie od pravého horního rohu (úvod i karty).              */
+/* --peel = jak daleko od rohu je fólie odlepená. Bez JS je rovnou     */
+/* odlepená; s JS začíná na 0 a odlepí se, až je prvek vidět.          */
+/* ------------------------------------------------------------------ */
 @property --peel {
   syntax: '<length>';
   inherits: true;
   initial-value: 0px;
 }
 
-@keyframes peel-in {
-  from { --peel: 0px; }
+.peel {
+  transition: --peel 1.3s cubic-bezier(0.22, 1, 0.36, 1) calc(var(--d, 0s) + var(--peel-wait, 0.3s));
 }
 
+/* Na úzkém telefonu menší roh, aby fólie nezmizela z půlky panelu */
 .peel-sheet {
-  --peel: 172px;
-  transition: --peel 0.9s cubic-bezier(0.22, 1, 0.36, 1);
-  animation: peel-in 1.6s cubic-bezier(0.22, 1, 0.36, 1) 0.7s backwards;
+  --peel: min(172px, 40vw);
+  --peel-wait: 0.6s;
 }
 
-.peel-sheet:hover {
-  --peel: 236px;
+.peel-card {
+  --peel: 132px;
+}
+
+.js .peel-trigger:not(.is-visible),
+.js .reveal:not(.is-visible) .peel {
+  --peel: 0px;
+}
+
+@media (hover: hover) {
+  .peel-sheet:hover {
+    --peel: min(236px, 55vw);
+    transition-delay: 0s;
+  }
+
+  .group:hover .peel-card {
+    --peel: 168px;
+    transition-delay: 0s;
+  }
 }
 
 .peel-film {
@@ -228,15 +235,13 @@
 
   .anim-rise,
   .anim-lift,
-  .anim-sheen,
-  .peel-sheet {
+  .anim-sheen {
     animation: none;
   }
 
-  .peel-sheet,
+  .peel,
   .js .reveal,
-  .js .reveal .draw-line,
-  .js .reveal .peel-cover {
+  .js .reveal .draw-line {
     transition: none;
   }
 
@@ -247,9 +252,5 @@
 
   .js .reveal .draw-line {
     transform: none;
-  }
-
-  .js .reveal .peel-cover {
-    clip-path: polygon(0% 0%, 46% 0%, 74% 100%, 74% 100%, 0% 100%);
   }
 }

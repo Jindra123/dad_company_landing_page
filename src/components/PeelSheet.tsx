@@ -12,7 +12,7 @@ export default function PeelSheet({ label, filmLabel, surfaceLabel }: PeelSheetP
         <div
             role="img"
             aria-label={label}
-            className="peel-sheet anim-rise relative mx-auto aspect-[5/6] w-full max-w-[25rem] -rotate-3"
+            className="peel peel-sheet peel-trigger anim-rise relative mx-auto aspect-[5/6] w-full max-w-[25rem] -rotate-3"
             style={{ '--d': '0.2s' } as React.CSSProperties}
         >
             <div className="absolute -inset-6 -z-10 rounded-[3rem] bg-film-400/25 blur-3xl" />
