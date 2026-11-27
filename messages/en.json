@@ -1,102 +1,92 @@
 {
-  "HomePage": {
-    "title": "Hello world!"
+  "Meta": {
+    "title": "BADESA s.r.o. | Protective self-adhesive films",
+    "description": "Protective self-adhesive films for metal, plastic, glass and coated surfaces. A Czech company based in Zlín, on the market since 2001. We help you choose and prepare a quote."
   },
   "Header": {
-    "Language": "Language",
-    "Badesa": "Badesa",
-    "About": "About",
-    "Industries": "Industries",
-    "Products": "Products",
-    "Process": "Process",
-    "GetAQuote": "Get a Quote",
-    "Quote": "Quote"
-  },
-  "About": {
-    "WhoWeAre": "Who We Are",
-    "PrecisionManufacturing": "Precision Manufacturing since 1985",
-    "Paragraph1": "FoilCo is a leading innovator in the foil manufacturing industry, dedicated to producing high-quality and versatile foil solutions for a wide range of applications. With decades of experience, we pride ourselves on our commitment to excellence, sustainable practices, and customer satisfaction.",
-    "Paragraph2": "We work closely with our clients to understand their unique requirements, offering tailored solutions and expert advice. From industrial uses to specialized packaging, FoilCo is your trusted partner for all foil needs."
-  },
-  "Contact": {
-    "Eyebrow": "Get in Touch",
-    "Title": "Contact Us",
-    "Description": "Ready to start your project? Whether you need a custom solution or just want to say hello, we are here to help.",
-    "EmailUs": "Email Us",
-    "CallUs": "Call Us",
-    "VisitUs": "Visit Us",
-    "EmailAction": "Send an email",
-    "CallAction": "Call now",
-    "MapAction": "Get directions"
+    "films": "Films",
+    "how": "How it works",
+    "about": "About",
+    "contact": "Contact",
+    "cta": "Request a quote",
+    "menu": "Menu",
+    "language": "Language"
   },
   "Hero": {
-    "Since": "2025",
-    "TitlePart1": "High-Quality Foils for",
-    "TitlePart2": "Every Need",
-    "Description": "Innovating with precision, delivering excellence in every sheet. Engineered for the future of industry.",
-    "ExploreProducts": "Explore Products",
-    "GetAQuote": "Get a Quote"
+    "eyebrow": "Protective self-adhesive films",
+    "title1": "Surfaces that arrive",
+    "title2": "without a scratch.",
+    "description": "We supply protective self-adhesive films for metal, plastic, glass and coated surfaces. They protect your material during production, transport and installation, and peel off without leaving a trace.",
+    "primary": "Browse films",
+    "secondary": "Request a quote",
+    "fact1": "On the market since 2001",
+    "fact2": "Czech company from Zlín",
+    "fact3": "Help with selection",
+    "filmLabel": "Protective film",
+    "surfaceLabel": "Clean surface"
   },
-  "Industries": {
-    "Versatility": "VERSATILITY",
-    "Headline": "Powering Innovation Across Sectors.",
-    "Description": "Our advanced foil solutions are engineered to meet the demanding requirements of diverse industries.",
-    "ElectronicsTitle": "Electronics",
-    "ElectronicsDescription": "Precision foils for PCBs and conductive applications.",
-    "AutomotiveTitle": "Automotive",
-    "AutomotiveDescription": "Lightweight and durable foils for vehicle components.",
-    "ConstructionTitle": "Construction",
-    "ConstructionDescription": "Protective and insulating foils for modern architecture.",
-    "PackagingTitle": "Packaging",
-    "PackagingDescription": "Food-safe and high-barrier foils for consumer goods.",
-    "AerospaceTitle": "Aerospace",
-    "AerospaceDescription": "Advanced foils for high-performance aerospace applications."
+  "Surfaces": {
+    "items": "Stainless steel sheets|Aluminium|Coated sheet metal|Plastic sheets|Window profiles|Glass and acrylic|Furniture parts|Carpets and floors"
   },
-  "Process": {
-    "ProcessWorkflow": "Our Process Workflow",
-    "MainTitle": "The Manufacturing Process",
-    "PolymerSelectionTitle": "Polymer Selection",
-    "PolymerSelectionDescription": "We source high-grade PVC, PE, and UV-stabilized granules to ensure durability against harsh weather.",
-    "PolymerSelectionImageAlt": "Plastic granules",
-    "ExtrusionMeltingTitle": "Extrusion & Melting",
-    "ExtrusionMeltingDescription": "Granules are melted and homogenized at precise temperatures before being pushed through a specialized die.",
-    "ExtrusionMeltingImageAlt": "Extrusion process",
-    "CalenderingFormingTitle": "Calendering & Forming",
-    "CalenderingFormingDescription": "The molten plastic is passed through rollers to achieve the exact thickness and flexibility required for gutters.",
-    "CalenderingFormingImageAlt": "Calendering rollers",
-    "UVStabilizationTreatmentTitle": "UV Stabilization & Treatment",
-    "UVStabilizationTreatmentDescription": "Protective coatings are applied to prevent brittleness and ensuring 20+ years of outdoor performance.",
-    "UVStabilizationTreatmentImageAlt": "UV protection",
-    "PrecisionSlittingTitle": "Precision Slitting",
-    "PrecisionSlittingDescription": "Master rolls are slit into specific widths (e.g., 330mm for gutters) and packaged for installation.",
-    "PrecisionSlittingImageAlt": "Slitting machine"
+  "Films": {
+    "eyebrow": "Range",
+    "title": "A film for every surface",
+    "description": "Every surface needs a different level of adhesion. We help you pick a film that holds exactly as long as it should, then comes off cleanly.",
+    "metalTitle": "Stainless steel and aluminium",
+    "metalText": "For sheets, coils and parts during cutting, bending, pressing and transport.",
+    "coatedTitle": "Coated surfaces",
+    "coatedText": "Gentle adhesion for painted and powder-coated sheets, panels and flashings.",
+    "plasticTitle": "Plastics and profiles",
+    "plasticText": "For plastic sheets, window and door profiles, covers and mouldings.",
+    "glassTitle": "Glass and glossy surfaces",
+    "glassText": "Low adhesion for glass, mirrors, acrylic and high-gloss parts.",
+    "furnitureTitle": "Furniture and interiors",
+    "furnitureText": "Protection for doors, worktops and cladding right up to handover.",
+    "floorTitle": "Floors and carpets",
+    "floorText": "Temporary protection during painting, moving and building work.",
+    "note": "Not sure which film is right for you?",
+    "noteLink": "Get in touch, we will advise"
   },
-  "Products": {
-    "MainTitle": "Construction & Waterproofing",
-    "GutterLinersName": "Gutter Liners",
-    "GutterLinersDescription": "Heavy-duty, UV-resistant plastic liners to waterproof aging gutters.",
-    "RoofUnderlaysName": "Roof Underlays",
-    "RoofUnderlaysDescription": "Breathable yet waterproof membranes for pitched roofing protection.",
-    "DampProofMembranesName": "Damp Proof Membranes",
-    "DampProofMembranesDescription": "Thick, puncture-resistant polyethylene for foundation moisture protection.",
-    "FacadeFoilsName": "Facade Foils",
-    "FacadeFoilsDescription": "UV-stable colored foils for cladding and window profile wrapping.",
-    "PondGeoLinersName": "Pond & Geo Liners",
-    "PondGeoLinersDescription": "Industrial-grade waterproofing for reservoirs and water management.",
-    "VaporBarriersName": "Vapor Barriers",
-    "VaporBarriersDescription": "High-performance air and vapor control layers for insulation systems."
+  "How": {
+    "eyebrow": "How it works",
+    "title": "Apply. Protect. Peel.",
+    "step1Title": "We choose the film",
+    "step1Text": "Tell us which surface you are protecting and what it will go through. We recommend the adhesion, thickness and roll width.",
+    "step2Title": "It protects when it matters",
+    "step2Text": "The film stays put during processing, storage and transport, guarding against scratches, dirt and abrasion.",
+    "step3Title": "Peel it off and you are done",
+    "step3Text": "After installation the film comes off easily and the surface underneath stays clean, with no adhesive residue."
   },
-  "Sustainability": {
-    "Eyebrow": "Eco-Conscious Manufacturing",
-    "MainTitle": "Sustainability by the Numbers",
-    "Description": "We are committed to reducing our carbon footprint through innovation and rigorous recycling standards.",
-    "RecyclingRate": "Recycling Rate",
-    "RecyclableMaterials": "Recyclable Materials Used",
-    "EfficiencyIncrease": "Efficiency Increase YoY",
-    "WaterUsage": "Water Usage",
-    "ISOCertified": "ISO 9001 Certified"
+  "About": {
+    "eyebrow": "About us",
+    "title": "A Czech company you deal with directly",
+    "p1": "BADESA s.r.o. has been on the Czech market since 2001. We focus on selling protective self-adhesive films and on making sure every customer gets a film that truly suits their surface.",
+    "p2": "With us you talk directly to someone who knows films. No call centre and no needless forms.",
+    "stat1Value": "2001",
+    "stat1Label": "year the company was founded",
+    "stat2Value": "Zlín",
+    "stat2Label": "registered office",
+    "stat3Value": "VAT",
+    "stat3Label": "we are VAT registered"
+  },
+  "Contact": {
+    "eyebrow": "Contact",
+    "title": "Tell us what you need to protect",
+    "description": "Just describe the surface and the approximate quantity. We will get back to you with a recommendation and a quote.",
+    "email": "E-mail",
+    "phone": "Phone",
+    "detailsTitle": "Company details",
+    "office": "Registered office",
+    "ico": "Company ID",
+    "dic": "VAT ID",
+    "dataBox": "Data box",
+    "registry": "Commercial register",
+    "registryValue": "{court}, section {section}, file {insert}"
   },
   "Footer": {
-    "Copyright": "Badesa s.r.o. All rights reserved."
+    "tagline": "Protective self-adhesive films",
+    "legal": "{name}, {address} · Company ID {ico} · VAT ID {dic} · Registered in the Commercial Register kept by the Regional Court in Brno, section {section}, file {insert}.",
+    "rights": "All rights reserved.",
+    "top": "Back to top"
   }
 }

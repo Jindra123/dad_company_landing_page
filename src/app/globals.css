@@ -2,13 +2,118 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Base styles for headings and body text to match Harvestra aesthetic */
-h1, h2, h3, h4, h5, h6 {
-  @apply font-bold text-dark-charcoal;
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+  }
+
+  body {
+    @apply bg-paper text-slate-600 antialiased;
+  }
+
+  h1, h2, h3 {
+    @apply text-ink font-extrabold tracking-tight;
+    text-wrap: balance;
+  }
+
+  ::selection {
+    @apply bg-film-200 text-ink;
+  }
+
+  :focus-visible {
+    @apply outline outline-2 outline-offset-4 outline-film-500;
+  }
 }
 
-body {
-  /* Background and text color handled by Tailwind classes in layout.tsx */
-  /* Font family set via layout.tsx as --font-manrope */
-  line-height: 1.6; /* Generous line height for readability */
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+  }
+
+  .eyebrow {
+    @apply text-xs font-bold uppercase tracking-[0.22em] text-film-600;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3.5 text-sm font-bold transition-all duration-300;
+  }
+
+  .btn-primary {
+    @apply btn bg-film-600 text-white shadow-lg shadow-film-600/25 hover:-translate-y-0.5 hover:bg-film-700 hover:shadow-xl hover:shadow-film-600/30;
+  }
+
+  .btn-ghost {
+    @apply btn border border-slate-300 bg-white/70 text-ink hover:-translate-y-0.5 hover:border-film-400 hover:text-film-700;
+  }
+}
+
+/* --- Povrchy a fólie (čisté CSS, žádné obrázky) --- */
+
+.surface-metal {
+  background:
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.14) 0 1px, rgba(15, 23, 42, 0.035) 1px 3px),
+    linear-gradient(120deg, #e8ecf1 0%, #c9d1da 22%, #f5f7f9 44%, #bcc5cf 68%, #e3e8ed 100%);
+}
+
+.surface-coated {
+  background:
+    radial-gradient(120% 80% at 20% 0%, rgba(255, 255, 255, 0.22), transparent 55%),
+    linear-gradient(135deg, #39424f 0%, #232a35 100%);
+}
+
+.surface-plastic {
+  background:
+    repeating-linear-gradient(0deg, transparent 0 22px, rgba(15, 23, 42, 0.06) 22px 23px),
+    linear-gradient(180deg, #ffffff 0%, #e9edf2 100%);
+}
+
+.surface-glass {
+  background:
+    linear-gradient(115deg, transparent 30%, rgba(255, 255, 255, 0.75) 38%, transparent 46%),
+    linear-gradient(115deg, transparent 52%, rgba(255, 255, 255, 0.45) 56%, transparent 60%),
+    linear-gradient(160deg, #d6eef2 0%, #a9d3dc 100%);
+}
+
+.surface-wood {
+  background:
+    repeating-linear-gradient(92deg, rgba(92, 56, 24, 0.16) 0 2px, transparent 2px 9px),
+    repeating-linear-gradient(88deg, rgba(255, 255, 255, 0.08) 0 1px, transparent 1px 14px),
+    linear-gradient(180deg, #c99a6b 0%, #b07f4f 100%);
+}
+
+.surface-carpet {
+  background:
+    radial-gradient(rgba(15, 23, 42, 0.16) 1px, transparent 1.4px) 0 0 / 6px 6px,
+    radial-gradient(rgba(255, 255, 255, 0.25) 1px, transparent 1.4px) 3px 3px / 6px 6px,
+    linear-gradient(135deg, #a7adb8 0%, #8a919e 100%);
+}
+
+.film {
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='84'%3E%3Ctext x='8' y='30' font-family='Arial,sans-serif' font-size='13' font-weight='700' letter-spacing='3' fill='white' fill-opacity='0.2'%3EBADESA%3C/text%3E%3Ctext x='82' y='72' font-family='Arial,sans-serif' font-size='13' font-weight='700' letter-spacing='3' fill='white' fill-opacity='0.2'%3EBADESA%3C/text%3E%3C/svg%3E"),
+    linear-gradient(135deg, rgba(27, 84, 217, 0.82) 0%, rgba(79, 141, 251, 0.66) 100%);
+}
+
+.film-back {
+  background: linear-gradient(225deg, #dbe9ff 0%, #9cc0ff 55%, #6fa3fb 100%);
+}
+
+.bg-grid {
+  background-image:
+    linear-gradient(to right, rgba(15, 23, 42, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.05) 1px, transparent 1px);
+  background-size: 44px 44px;
+  mask-image: radial-gradient(ellipse 80% 70% at 50% 30%, #000 30%, transparent 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-marquee,
+  .animate-sheen {
+    animation: none;
+  }
 }

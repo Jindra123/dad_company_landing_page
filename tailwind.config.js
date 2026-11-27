@@ -1,35 +1,44 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
   content: [
-    './src/pages/**/*.{js,ts,jsx,tsx,mdx}',
     './src/components/**/*.{js,ts,jsx,tsx,mdx}',
     './src/app/**/*.{js,ts,jsx,tsx,mdx}',
   ],
   theme: {
     extend: {
       colors: {
-        'forest-green': '#2E5C35', // Primary action color
-        'sage-green': '#E8F5E9',   // Secondary/accent for backgrounds/highlights
-        'light-gray': '#F9FAFB',   // Very soft light grey for section breaks
-        'dark-charcoal': '#1A1A1A',// Headings, avoiding pure black
-        'light-text-gray': '#4A4A4A',// Body text
-        'white': '#FFFFFF',        // Clean white for main content backgrounds
+        ink: '#0A1222',
+        paper: '#F5F7FA',
+        film: {
+          50: '#EEF5FF',
+          100: '#D9E8FF',
+          200: '#B6D2FF',
+          300: '#85B3FF',
+          400: '#4F8DFB',
+          500: '#2A6BF2',
+          600: '#1B54D9',
+          700: '#1843AE',
+          800: '#183A8A',
+          900: '#16306B',
+        },
       },
-      borderRadius: {
-        '2xl': '1.5rem', // For cards
-        '3xl': '2rem',   // For more pronounced rounding
+      fontFamily: {
+        sans: ['var(--font-manrope)', 'system-ui', 'sans-serif'],
       },
-      boxShadow: {
-        'sm': '0 1px 2px 0 rgba(0, 0, 0, 0.05)',
-        'md': '0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06)',
-        'lg': '0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05)',
+      keyframes: {
+        marquee: {
+          from: { transform: 'translateX(0)' },
+          to: { transform: 'translateX(-50%)' },
+        },
+        sheen: {
+          '0%, 60%': { transform: 'translateX(-120%) skewX(-20deg)' },
+          '100%': { transform: 'translateX(320%) skewX(-20deg)' },
+        },
       },
-      spacing: {
-        '16': '4rem', // Default Tailwind values might be too small for "ample padding"
-        '20': '5rem',
-        '24': '6rem',
-        '32': '8rem',
-      }
+      animation: {
+        marquee: 'marquee 40s linear infinite',
+        sheen: 'sheen 6s ease-in-out infinite',
+      },
     },
   },
   plugins: [],

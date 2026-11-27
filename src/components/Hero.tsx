@@ -1,102 +1,78 @@
 "use client";
 
-import { motion } from 'framer-motion';
-import { ArrowRight, ChevronRight } from 'lucide-react';
+import { motion, useReducedMotion, type Variants } from 'framer-motion';
+import { ArrowDown, ArrowUpRight } from 'lucide-react';
 import { useTranslations } from 'next-intl';
 
-import { Link } from '@/i18n/navigation';
+import PeelSheet from '@/components/PeelSheet';
 
 export default function Hero() {
     const t = useTranslations('Hero');
+    const reduce = useReducedMotion();
+
+    const container: Variants = {
+        hidden: {},
+        visible: { transition: { staggerChildren: 0.12, delayChildren: 0.1 } },
+    };
+    const item: Variants = {
+        hidden: { opacity: 0, y: 28 },
+        visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: [0.22, 1, 0.36, 1] } },
+    };
+
+    const facts = [t('fact1'), t('fact2'), t('fact3')];
 
     return (
-        <section
-            id="hero"
-            className="relative bg-white min-h-screen flex items-center justify-center text-center pt-32 pb-20 overflow-hidden"
-        >
-            <div className="absolute inset-0 overflow-hidden pointer-events-none">
-                <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px]" />
+        <section id="top" className="relative overflow-hidden pb-20 pt-32 md:pb-28 md:pt-44">
+            <div className="bg-grid pointer-events-none absolute inset-0" aria-hidden="true" />
+            <div
+                className="pointer-events-none absolute -right-40 -top-40 h-[34rem] w-[34rem] rounded-full bg-film-300/30 blur-[110px]"
+                aria-hidden="true"
+            />
 
-                <motion.div
-                    animate={{
-                        scale: [1, 1.1, 1],
-                        x: [0, 20, 0],
-                        y: [0, 15, 0],
-                    }}
-                    transition={{
-                        duration: 8,
-                        repeat: Infinity,
-                        ease: "easeInOut"
-                    }}
-                    className="absolute top-[-10%] left-[-10%] w-[500px] h-[500px] bg-blue-400 rounded-full mix-blend-multiply filter blur-[96px] opacity-20 md:opacity-30"
-                />
+            <div className="container-page relative grid items-center gap-16 lg:grid-cols-[1.15fr_0.85fr]">
+                <motion.div variants={container} initial={reduce ? false : 'hidden'} animate="visible">
+                    <motion.p variants={item} className="eyebrow mb-6 flex items-center gap-3">
+                        <span className="h-px w-8 bg-film-500" />
+                        {t('eyebrow')}
+                    </motion.p>
 
-                <motion.div
-                    animate={{
-                        scale: [1, 1.2, 1],
-                        x: [0, -30, 0],
-                        y: [0, -20, 0],
-                    }}
-                    transition={{
-                        duration: 10,
-                        repeat: Infinity,
-                        ease: "easeInOut",
-                        delay: 1
-                    }}
-                    className="absolute bottom-[-10%] right-[-5%] w-[600px] h-[600px] bg-blue-900 rounded-full mix-blend-multiply filter blur-[112px] opacity-10 md:opacity-20"
-                />
-            </div>
+                    <motion.h1 variants={item} className="text-[2.6rem] leading-[1.05] sm:text-6xl lg:text-7xl">
+                        {t('title1')}{' '}
+                        <span className="bg-gradient-to-r from-film-700 to-film-400 bg-clip-text text-transparent">
+                            {t('title2')}
+                        </span>
+                    </motion.h1>
 
-            <div className="container mx-auto px-4 relative z-10">
-                <motion.div
-                    initial={{ opacity: 0, y: 30 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.8, ease: "easeOut" }}
-                >
-                    <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 border border-blue-100 text-blue-800 text-xs font-bold tracking-widest uppercase mb-8">
-                        <span className="w-2 h-2 rounded-full bg-blue-600 animate-pulse" />
-                        {t('Since') || "Est. 1995"}
-                    </div>
+                    <motion.p variants={item} className="mt-7 max-w-xl text-lg leading-relaxed text-slate-600">
+                        {t('description')}
+                    </motion.p>
 
-                    <h1 className="text-5xl sm:text-6xl md:text-8xl font-bold leading-[1.1] text-slate-900 max-w-5xl mx-auto tracking-tight mb-8">
-                        {t('TitlePart1')} <span className="text-blue-700">{t('TitlePart2')}</span>
-                    </h1>
+                    <motion.div variants={item} className="mt-9 flex flex-col gap-3 sm:flex-row">
+                        <a href="#folie" className="btn-primary">
+                            {t('primary')}
+                            <ArrowDown size={16} strokeWidth={2.5} />
+                        </a>
+                        <a href="#kontakt" className="btn-ghost">
+                            {t('secondary')}
+                            <ArrowUpRight size={16} strokeWidth={2.5} />
+                        </a>
+                    </motion.div>
 
-                    <p className="text-lg md:text-xl text-slate-600 max-w-2xl mx-auto font-normal leading-relaxed mb-10">
-                        {t('Description')}
-                    </p>
-
-                    <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-                        <Link
-                            href="#products"
-                            className="group flex items-center justify-center gap-2 bg-blue-900 text-white hover:bg-slate-900 font-semibold py-4 px-8 rounded-full transition-all duration-300 ease-in-out shadow-lg hover:shadow-blue-900/20 hover:-translate-y-1 min-w-[180px]"
-                        >
-                            {t('ExploreProducts')}
-                            <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />
-                        </Link>
-
-                        <Link
-                            href="#contact"
-                            className="group flex items-center justify-center gap-2 bg-white text-slate-700 border border-slate-200 hover:border-blue-300 hover:text-blue-900 font-semibold py-4 px-8 rounded-full transition-all duration-300 ease-in-out min-w-[180px]"
-                        >
-                            {t('GetAQuote')}
-                            <ChevronRight size={18} className="text-slate-400 group-hover:text-blue-600" />
-                        </Link>
-                    </div>
+                    <motion.ul
+                        variants={item}
+                        className="mt-12 flex flex-wrap gap-x-8 gap-y-3 border-t border-slate-200 pt-6 text-sm font-semibold text-slate-500"
+                    >
+                        {facts.map((fact) => (
+                            <li key={fact} className="flex items-center gap-2">
+                                <span className="h-1.5 w-1.5 rounded-full bg-film-500" />
+                                {fact}
+                            </li>
+                        ))}
+                    </motion.ul>
                 </motion.div>
 
-                <motion.div
-                    initial={{ opacity: 0 }}
-                    animate={{ opacity: 1 }}
-                    transition={{ delay: 1.5, duration: 1 }}
-                    className="absolute bottom-[-12vh] left-1/2 -translate-x-1/2 flex flex-col items-center gap-2"
-                >
-                    <span className="text-xs font-medium text-slate-400 uppercase tracking-widest">Scroll</span>
-                    <div className="w-[1px] h-12 bg-gradient-to-b from-slate-300 to-transparent" />
-                </motion.div>
+                <PeelSheet filmLabel={t('filmLabel')} surfaceLabel={t('surfaceLabel')} />
             </div>
-
-            <div className="absolute bottom-0 left-0 w-full h-24 bg-gradient-to-t from-white to-transparent z-20 pointer-events-none" />
         </section>
     );
 }
