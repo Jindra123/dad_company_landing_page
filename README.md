@@ -29,15 +29,21 @@ pnpm start    # náhled složky out/ (port z proměnné PORT, výchozí 3000)
 
 ## Nasazení na Render
 
-**Doporučeno – Static Site (neusíná, CDN zdarma):**
+**Doporučeno – Static Site (zdarma, neusíná, CDN):** vše je popsané v `render.yaml`.
+V Render Dashboardu zvolte *New → Blueprint* a vyberte tento repozitář. Render podle souboru
+vytvoří službu `badesa-web` včetně buildu, přesměrování `/` → `/cs/`, hlaviček a domény `www.badesa.cz`.
 
-- Build command: `pnpm install --frozen-lockfile && pnpm build`
-- Publish directory: `out`
-- Redirects/Rewrites: `/` → `/cs/`, typ *Redirect (301)*
-- Headers (`/*`): `X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin`,
-  `X-Frame-Options: DENY`
+DNS u registrátora domény:
 
-**Web Service (současné nastavení):** build stejný, start command `pnpm start`.
+| Záznam | Název | Hodnota |
+| --- | --- | --- |
+| CNAME | `www` | `badesa-web.onrender.com` (přesnou adresu ukáže Render u služby) |
+| A | `@` (badesa.cz) | `216.24.57.1` |
+
+Případné záznamy AAAA pro `@` a `www` smažte. HTTPS certifikát vystaví Render automaticky a
+`badesa.cz` přesměruje na `www.badesa.cz`. Záznamy MX pro e-mail nechte beze změny.
+
+**Web Service (původní nastavení):** build stejný, start command `pnpm start`.
 Server `scripts/serve.mjs` obslouží složku `out/`, přesměruje `/` na `/cs/` a přidá bezpečnostní hlavičky.
 Na free tarifu po 15 minutách nečinnosti usíná.
 

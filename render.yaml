@@ -1,0 +1,40 @@
+# Render Blueprint – web BADESA jako statický web (Static Site).
+# Static Site je na Renderu zdarma a na rozdíl od free Web Service neusíná.
+# Vytvoření: Render Dashboard → New → Blueprint → vybrat tento repozitář.
+services:
+  - type: web
+    name: badesa-web
+    runtime: static
+    # Render sám pnpm nezná, proto se instaluje přesná verze z package.json (packageManager).
+    buildCommand: npx --yes pnpm@10.29.2 install --frozen-lockfile && npx --yes pnpm@10.29.2 build
+    staticPublishPath: ./out
+    previews:
+      generation: off
+    envVars:
+      - key: SKIP_INSTALL_DEPS
+        value: "true"
+      - key: NEXT_PUBLIC_SITE_URL
+        value: https://www.badesa.cz
+    domains:
+      # Render k www automaticky přidá i badesa.cz s přesměrováním na www.
+      - www.badesa.cz
+    routes:
+      - type: redirect
+        source: /
+        destination: /cs/
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
+      - path: /*
+        name: X-Frame-Options
+        value: DENY
+      - path: /*
+        name: Permissions-Policy
+        value: camera=(), microphone=(), geolocation=()
+      - path: /_next/static/*
+        name: Cache-Control
+        value: public, max-age=31536000, immutable
