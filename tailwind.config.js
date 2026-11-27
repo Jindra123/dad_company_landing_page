@@ -25,20 +25,6 @@ module.exports = {
       fontFamily: {
         sans: ['var(--font-manrope)', 'system-ui', 'sans-serif'],
       },
-      keyframes: {
-        marquee: {
-          from: { transform: 'translateX(0)' },
-          to: { transform: 'translateX(-50%)' },
-        },
-        sheen: {
-          '0%, 60%': { transform: 'translateX(-120%) skewX(-20deg)' },
-          '100%': { transform: 'translateX(320%) skewX(-20deg)' },
-        },
-      },
-      animation: {
-        marquee: 'marquee 40s linear infinite',
-        sheen: 'sheen 6s ease-in-out infinite',
-      },
     },
   },
   plugins: [],

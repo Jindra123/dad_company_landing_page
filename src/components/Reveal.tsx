@@ -1,8 +1,6 @@
 "use client";
 
-import type { ReactNode } from 'react';
-
-import { motion, useReducedMotion } from 'framer-motion';
+import { useEffect, useRef, type ReactNode } from 'react';
 
 interface RevealProps {
     children: ReactNode;
@@ -10,19 +8,36 @@ interface RevealProps {
     className?: string;
 }
 
-/** Jemné vyjetí obsahu při prvním zobrazení ve viewportu. */
-export default function Reveal({ children, delay = 0, className }: RevealProps) {
-    const reduce = useReducedMotion();
+/**
+ * Obsah jemně vyjede při prvním zobrazení. Animaci řídí CSS (.reveal v globals.css),
+ * tady se jen přidá třída. Bez JavaScriptu je obsah vidět rovnou.
+ */
+export default function Reveal({ children, delay = 0, className = '' }: RevealProps) {
+    const ref = useRef<HTMLDivElement>(null);
+
+    useEffect(() => {
+        const element = ref.current;
+        if (!element) return;
+        if (!('IntersectionObserver' in window)) {
+            element.classList.add('is-visible');
+            return;
+        }
+        const observer = new IntersectionObserver(
+            ([entry]) => {
+                if (entry.isIntersecting) {
+                    element.classList.add('is-visible');
+                    observer.disconnect();
+                }
+            },
+            { rootMargin: '0px 0px -60px 0px' },
+        );
+        observer.observe(element);
+        return () => observer.disconnect();
+    }, []);
 
     return (
-        <motion.div
-            className={className}
-            initial={reduce ? false : { opacity: 0, y: 28 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: '-60px' }}
-            transition={{ duration: 0.7, delay, ease: [0.22, 1, 0.36, 1] }}
-        >
+        <div ref={ref} className={`reveal ${className}`} style={{ '--d': `${delay}s` } as React.CSSProperties}>
             {children}
-        </motion.div>
+        </div>
     );
 }

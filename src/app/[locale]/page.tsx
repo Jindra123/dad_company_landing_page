@@ -4,8 +4,7 @@ import About from '@/components/About';
 import Contact from '@/components/Contact';
 import Films from '@/components/Films';
 import Hero from '@/components/Hero';
-import How from '@/components/How';
-import Surfaces from '@/components/Surfaces';
+import Lifecycle from '@/components/Lifecycle';
 
 export default async function Home({ params }: { params: Promise<{ locale: string }> }) {
     const { locale } = await params;
@@ -14,9 +13,8 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
     return (
         <>
             <Hero />
-            <Surfaces />
             <Films />
-            <How />
+            <Lifecycle />
             <About />
             <Contact />
         </>

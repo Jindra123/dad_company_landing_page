@@ -1,9 +1,9 @@
 /**
  * Údaje o společnosti na jednom místě.
  *
- * Právní údaje pocházejí z ARES a obchodního rejstříku (ověřeno 27. 11. 2026).
- * E-mail a telefon nejsou nikde veřejně uvedené – doplňte je sem.
- * Dokud zůstanou prázdné, web je nezobrazuje.
+ * Právní údaje pocházejí z ARES a obchodního rejstříku (ověřeno 27. 11. 2026)
+ * a zobrazují se v patičce (§ 435 občanského zákoníku). E-mail a telefon se
+ * zobrazují v sekci Poptávka; prázdná hodnota se na webu nezobrazí.
  */
 export const company = {
     name: 'BADESA s.r.o.',
@@ -15,19 +15,17 @@ export const company = {
     city: 'Zlín',
     country: 'CZ',
     founded: 2001,
-    registryCourt: 'Krajský soud v Brně',
     registrySection: 'C',
     registryInsert: '39173',
-    dataBox: '837qeup',
 
-    // TODO: doplnit skutečné kontakty, např. 'info@badesa.cz' a '+420 600 000 000'
-    email: '' as string,
-    phone: '' as string,
+    email: 'domin@post.cz' as string,
+    phone: '+420 725 607 366' as string,
 } as const;
 
-export const siteUrl =
-    process.env.NEXT_PUBLIC_SITE_URL ?? 'https://dad-company-landing-page.onrender.com';
+export const address = `${company.street}, ${company.zip} ${company.city}`;
 
-/** Telefon bez mezer pro odkaz tel: */
-export const phoneHref = company.phone ? `tel:${company.phone.replace(/\s+/g, '')}` : '';
-export const emailHref = company.email ? `mailto:${company.email}` : '';
+/** Adresa webu bez koncového lomítka. Po pořízení vlastní domény nastavte NEXT_PUBLIC_SITE_URL. */
+export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL ?? 'https://dad-company-landing-page.onrender.com').replace(/\/$/, '');
+
+export const phoneE164 = company.phone.replace(/\s+/g, '');
+export const phoneHref = company.phone ? `tel:${phoneE164}` : '';

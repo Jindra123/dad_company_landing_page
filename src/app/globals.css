@@ -22,7 +22,11 @@
   }
 
   :focus-visible {
-    @apply outline outline-2 outline-offset-4 outline-film-500;
+    @apply outline outline-2 outline-offset-4 outline-film-600;
+  }
+
+  .on-dark :focus-visible {
+    @apply outline-white;
   }
 }
 
@@ -32,11 +36,11 @@
   }
 
   .eyebrow {
-    @apply text-xs font-bold uppercase tracking-[0.22em] text-film-600;
+    @apply text-xs font-bold uppercase tracking-[0.22em] text-film-700;
   }
 
   .btn {
-    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3.5 text-sm font-bold transition-all duration-300;
+    @apply inline-flex min-h-[3rem] items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-bold transition-all duration-300;
   }
 
   .btn-primary {
@@ -44,55 +48,157 @@
   }
 
   .btn-ghost {
-    @apply btn border border-slate-300 bg-white/70 text-ink hover:-translate-y-0.5 hover:border-film-400 hover:text-film-700;
+    @apply btn border border-slate-300 bg-white/70 text-ink hover:-translate-y-0.5 hover:border-film-500 hover:text-film-700;
   }
 }
 
-/* --- Povrchy a fólie (čisté CSS, žádné obrázky) --- */
+/* ------------------------------------------------------------------ */
+/* Animace: vše v CSS. Bez JavaScriptu je obsah normálně vidět.         */
+/* Třídu .js nastavuje inline skript v layoutu ještě před vykreslením. */
+/* ------------------------------------------------------------------ */
 
-.surface-metal {
-  background:
-    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.14) 0 1px, rgba(15, 23, 42, 0.035) 1px 3px),
-    linear-gradient(120deg, #e8ecf1 0%, #c9d1da 22%, #f5f7f9 44%, #bcc5cf 68%, #e3e8ed 100%);
+@keyframes rise {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: none; }
 }
 
-.surface-coated {
-  background:
-    radial-gradient(120% 80% at 20% 0%, rgba(255, 255, 255, 0.22), transparent 55%),
-    linear-gradient(135deg, #39424f 0%, #232a35 100%);
+@keyframes lift {
+  from { transform: translateY(18px); }
+  to { transform: none; }
 }
 
-.surface-plastic {
-  background:
-    repeating-linear-gradient(0deg, transparent 0 22px, rgba(15, 23, 42, 0.06) 22px 23px),
-    linear-gradient(180deg, #ffffff 0%, #e9edf2 100%);
+.anim-rise {
+  animation: rise 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: var(--d, 0s);
 }
 
-.surface-glass {
-  background:
-    linear-gradient(115deg, transparent 30%, rgba(255, 255, 255, 0.75) 38%, transparent 46%),
-    linear-gradient(115deg, transparent 52%, rgba(255, 255, 255, 0.45) 56%, transparent 60%),
-    linear-gradient(160deg, #d6eef2 0%, #a9d3dc 100%);
+/* Nadpis je vidět hned (kvůli LCP), jen se jemně posune. */
+.anim-lift {
+  animation: lift 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: var(--d, 0s);
 }
 
-.surface-wood {
-  background:
-    repeating-linear-gradient(92deg, rgba(92, 56, 24, 0.16) 0 2px, transparent 2px 9px),
-    repeating-linear-gradient(88deg, rgba(255, 255, 255, 0.08) 0 1px, transparent 1px 14px),
-    linear-gradient(180deg, #c99a6b 0%, #b07f4f 100%);
+.js .reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition:
+    opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1) var(--d, 0s),
+    transform 0.7s cubic-bezier(0.22, 1, 0.36, 1) var(--d, 0s);
 }
 
-.surface-carpet {
+.js .reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* Linka v sekci Ochrana po celou cestu */
+.js .reveal .draw-line {
+  transform: scaleX(0);
+  transition: transform 1.4s cubic-bezier(0.22, 1, 0.36, 1) 0.2s;
+}
+
+.js .reveal.is-visible .draw-line {
+  transform: scaleX(1);
+}
+
+/* Odhrnutí fólie na kartách */
+.peel-cover {
+  clip-path: polygon(0% 0%, 46% 0%, 74% 100%, 74% 100%, 0% 100%);
+}
+
+.js .reveal .peel-cover {
+  clip-path: polygon(0% 0%, 100% 0%, 100% 0%, 100% 100%, 0% 100%);
+  transition: clip-path 1.1s cubic-bezier(0.22, 1, 0.36, 1) calc(var(--d, 0s) + 0.3s);
+}
+
+.js .reveal.is-visible .peel-cover {
+  clip-path: polygon(0% 0%, 46% 0%, 74% 100%, 74% 100%, 0% 100%);
+}
+
+/* Odlepující se roh v úvodu: délka odlepení je v proměnné --peel */
+@property --peel {
+  syntax: '<length>';
+  inherits: true;
+  initial-value: 0px;
+}
+
+@keyframes peel-in {
+  from { --peel: 0px; }
+}
+
+.peel-sheet {
+  --peel: 128px;
+  transition: --peel 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+  animation: peel-in 1.6s cubic-bezier(0.22, 1, 0.36, 1) 0.7s backwards;
+}
+
+.peel-sheet:hover {
+  --peel: 190px;
+}
+
+.peel-film {
+  clip-path: polygon(0 0, calc(100% - var(--peel)) 0, 100% var(--peel), 100% 100%, 0 100%);
+}
+
+.peel-corner {
+  width: var(--peel);
+  height: var(--peel);
+}
+
+@keyframes sheen {
+  0%, 60% { transform: translateX(-120%) skewX(-20deg); }
+  100% { transform: translateX(320%) skewX(-20deg); }
+}
+
+.anim-sheen {
+  animation: sheen 6s ease-in-out infinite;
+}
+
+/* ------------------------------------------------------------------ */
+/* Povrchy a fólie (čisté CSS, žádné obrázky)                          */
+/* ------------------------------------------------------------------ */
+
+/* Lakovaný stěnový panel se šedým mikroprofilováním */
+.surface-panel {
   background:
-    radial-gradient(rgba(15, 23, 42, 0.16) 1px, transparent 1.4px) 0 0 / 6px 6px,
-    radial-gradient(rgba(255, 255, 255, 0.25) 1px, transparent 1.4px) 3px 3px / 6px 6px,
-    linear-gradient(135deg, #a7adb8 0%, #8a919e 100%);
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.35) 0 2px, rgba(15, 23, 42, 0.06) 2px 4px, transparent 4px 38px),
+    repeating-linear-gradient(90deg, transparent 0 34px, rgba(15, 23, 42, 0.1) 34px 38px),
+    linear-gradient(120deg, #e4e8ed 0%, #c7ced6 30%, #eef1f4 55%, #bfc7d0 80%, #dfe4e9 100%);
+}
+
+/* Řez sendvičovým panelem: plech, PIR jádro, plech */
+.surface-sandwich {
+  background:
+    linear-gradient(180deg, transparent 0 66%, #b9c1ca 66% 70%, #d6dce2 70%),
+    linear-gradient(180deg, transparent 0 26%, #c9d0d8 26% 29%, #f0d57a 29% 66%, transparent 66%),
+    repeating-linear-gradient(90deg, #e9edf1 0 22px, #c9d0d8 22px 26px, #f4f6f8 26px 30px, #dde2e7 30px 52px);
+}
+
+/* Trapézový střešní plech v barvě antracit */
+.surface-roof {
+  background:
+    repeating-linear-gradient(90deg,
+      #3d434c 0 22px,
+      #5b636e 22px 28px,
+      #7a838f 28px 34px,
+      #4a515b 34px 40px,
+      #2e333a 40px 50px);
+}
+
+/* Stavba: prosklená fasáda v rámech */
+.surface-build {
+  background:
+    linear-gradient(90deg, #64748b 0 6px, transparent 6px) 0 0 / 33.333% 100%,
+    linear-gradient(180deg, #64748b 0 6px, transparent 6px) 0 0 / 100% 50%,
+    linear-gradient(115deg, transparent 30%, rgba(255, 255, 255, 0.6) 38%, transparent 46%),
+    linear-gradient(115deg, transparent 56%, rgba(255, 255, 255, 0.35) 60%, transparent 64%),
+    linear-gradient(160deg, #cfe7ee 0%, #9ccad6 100%);
 }
 
 .film {
   background:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='84'%3E%3Ctext x='8' y='30' font-family='Arial,sans-serif' font-size='13' font-weight='700' letter-spacing='3' fill='white' fill-opacity='0.2'%3EBADESA%3C/text%3E%3Ctext x='82' y='72' font-family='Arial,sans-serif' font-size='13' font-weight='700' letter-spacing='3' fill='white' fill-opacity='0.2'%3EBADESA%3C/text%3E%3C/svg%3E"),
-    linear-gradient(135deg, rgba(27, 84, 217, 0.82) 0%, rgba(79, 141, 251, 0.66) 100%);
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='84'%3E%3Ctext x='8' y='30' font-family='Arial,sans-serif' font-size='13' font-weight='700' letter-spacing='3' fill='white' fill-opacity='0.22'%3EBADESA%3C/text%3E%3Ctext x='82' y='72' font-family='Arial,sans-serif' font-size='13' font-weight='700' letter-spacing='3' fill='white' fill-opacity='0.22'%3EBADESA%3C/text%3E%3C/svg%3E"),
+    linear-gradient(135deg, rgba(27, 84, 217, 0.84) 0%, rgba(79, 141, 251, 0.68) 100%);
 }
 
 .film-back {
@@ -112,8 +218,30 @@
     scroll-behavior: auto;
   }
 
-  .animate-marquee,
-  .animate-sheen {
+  .anim-rise,
+  .anim-lift,
+  .anim-sheen,
+  .peel-sheet {
     animation: none;
+  }
+
+  .peel-sheet,
+  .js .reveal,
+  .js .reveal .draw-line,
+  .js .reveal .peel-cover {
+    transition: none;
+  }
+
+  .js .reveal {
+    opacity: 1;
+    transform: none;
+  }
+
+  .js .reveal .draw-line {
+    transform: none;
+  }
+
+  .js .reveal .peel-cover {
+    clip-path: polygon(0% 0%, 46% 0%, 74% 100%, 74% 100%, 0% 100%);
   }
 }

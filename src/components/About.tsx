@@ -25,18 +25,16 @@ export default function About() {
                         <p>{t('p2')}</p>
                     </Reveal>
 
-                    <dl className="mt-12 grid grid-cols-3 gap-4 border-t border-slate-200 pt-8">
-                        {stats.map((stat, index) => (
-                            <Reveal key={stat.label} delay={0.15 + index * 0.1}>
-                                <div className="flex flex-col-reverse">
-                                    <dt className="mt-2 text-sm leading-snug text-slate-500">{stat.label}</dt>
-                                    <dd className="text-3xl font-extrabold tracking-tight text-ink sm:text-4xl">
-                                        {stat.value}
-                                    </dd>
+                    <Reveal delay={0.2}>
+                        <dl className="mt-12 grid grid-cols-1 gap-6 border-t border-slate-200 pt-8 sm:grid-cols-3 sm:gap-4">
+                            {stats.map((stat) => (
+                                <div key={stat.label} className="flex flex-col-reverse">
+                                    <dt className="mt-1 text-sm leading-snug text-slate-600">{stat.label}</dt>
+                                    <dd className="text-4xl font-extrabold tracking-tight text-ink">{stat.value}</dd>
                                 </div>
-                            </Reveal>
-                        ))}
-                    </dl>
+                            ))}
+                        </dl>
+                    </Reveal>
                 </div>
             </div>
         </section>
