@@ -19,7 +19,7 @@ export const company = {
     registryInsert: '39173',
 
     email: 'domin@post.cz' as string,
-    phone: '+420 725 607 366' as string,
+    phone: '+420 607 262 323' as string,
 } as const;
 
 export const address = `${company.street}, ${company.zip} ${company.city}`;
