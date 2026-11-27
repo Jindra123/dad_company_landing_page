@@ -45,7 +45,7 @@ export default function Contact() {
                                     <li key={channel.label}>
                                         <a
                                             href={channel.href}
-                                            className="group flex items-center gap-5 rounded-3xl bg-white/10 p-5 ring-1 ring-white/25 transition-all duration-300 hover:-translate-y-0.5 hover:bg-white hover:ring-white sm:p-6"
+                                            className="group flex items-center gap-5 rounded-3xl bg-white/10 p-5 ring-1 ring-white/25 transition-all duration-300 motion-safe:hover:-translate-y-0.5 hover:bg-white hover:ring-white sm:p-6"
                                         >
                                             <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-white text-film-700 shadow-md transition-colors duration-300 group-hover:bg-film-600 group-hover:text-white">
                                                 <channel.icon size={22} aria-hidden="true" />

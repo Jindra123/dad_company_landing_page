@@ -21,7 +21,7 @@ const config = {
     trailingSlash: true,
     redirects: [{ source: '/', destination: '/cs/', type: 301 }],
     headers: [
-        { source: '**/*', headers: securityHeaders },
+        { source: '**', headers: [...securityHeaders, { key: 'Cache-Control', value: 'public, max-age=0, must-revalidate' }] },
         { source: '_next/static/**', headers: [{ key: 'Cache-Control', value: 'public, max-age=31536000, immutable' }] },
     ],
 };

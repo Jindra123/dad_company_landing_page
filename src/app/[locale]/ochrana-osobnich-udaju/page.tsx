@@ -15,9 +15,19 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
     return {
         title: t('metaTitle'),
+        description: t('description'),
         alternates: {
             canonical: `/${locale}${path}`,
-            languages: { cs: `/cs${path}`, en: `/en${path}` },
+            languages: { cs: `/cs${path}`, en: `/en${path}`, 'x-default': `/cs${path}` },
+        },
+        openGraph: {
+            type: 'website',
+            url: `/${locale}${path}`,
+            siteName: company.name,
+            title: t('metaTitle'),
+            description: t('description'),
+            locale: locale === 'cs' ? 'cs_CZ' : 'en_US',
+            images: [{ url: '/og-image.png', width: 1200, height: 630 }],
         },
     };
 }

@@ -26,9 +26,9 @@ export default function Footer() {
                         <Logo light />
                         <p className="mt-3 text-sm">{t('tagline')}</p>
                     </div>
-                    <nav className="flex flex-wrap gap-x-8 gap-y-3 text-sm font-semibold">
+                    <nav aria-label={t('nav')} className="flex flex-wrap gap-x-6 gap-y-1 text-sm font-semibold">
                         {links.map((link) => (
-                            <a key={link.href} href={link.href} className="transition-colors hover:text-white">
+                            <a key={link.href} href={link.href} className="py-2 transition-colors hover:text-white">
                                 {link.label}
                             </a>
                         ))}
@@ -53,11 +53,11 @@ export default function Footer() {
                     <div className="flex items-center gap-6">
                         <a
                             href={`/${locale}/ochrana-osobnich-udaju/`}
-                            className="font-semibold underline-offset-4 hover:text-white hover:underline"
+                            className="py-2 font-semibold underline-offset-4 hover:text-white hover:underline"
                         >
                             {t('privacy')}
                         </a>
-                        <a href={`${home}#top`} className="group inline-flex items-center gap-1.5 font-semibold hover:text-white">
+                        <a href={`${home}#top`} className="group inline-flex items-center gap-1.5 py-2 font-semibold hover:text-white">
                             {t('top')}
                             <ArrowUp size={14} aria-hidden="true" className="transition-transform group-hover:-translate-y-0.5" />
                         </a>

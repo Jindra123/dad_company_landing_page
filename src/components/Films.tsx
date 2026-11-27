@@ -24,7 +24,7 @@ export default function Films() {
                 <div className="mt-14 grid gap-6 md:grid-cols-3">
                     {segments.map((segment, index) => (
                         <Reveal key={segment.key} delay={index * 0.1} className="h-full">
-                            <article className="group flex h-full flex-col overflow-hidden rounded-3xl border border-slate-200 bg-white transition-all duration-300 hover:-translate-y-1.5 hover:border-film-200 hover:shadow-xl hover:shadow-film-900/10">
+                            <article className="group flex h-full flex-col overflow-hidden rounded-3xl border border-slate-200 bg-white transition-all duration-300 motion-safe:hover:-translate-y-1.5 hover:border-film-200 hover:shadow-xl hover:shadow-film-900/10">
                                 <div className={`relative h-48 overflow-hidden ${segment.surface}`} aria-hidden="true">
                                     <div className="peel-cover film absolute inset-0" />
                                     <span className="absolute left-5 top-5 flex h-9 w-9 items-center justify-center rounded-full bg-white text-sm font-extrabold text-ink shadow-md">

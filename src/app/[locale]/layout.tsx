@@ -9,6 +9,7 @@ import { getTranslations, setRequestLocale } from 'next-intl/server';
 import '../globals.css';
 import Footer from '@/components/Footer';
 import Header from '@/components/Header';
+import { REVEAL_SCRIPT } from '@/components/Reveal';
 import { company, phoneE164, siteUrl } from '@/config/company';
 import { routing } from '@/i18n/routing';
 
@@ -66,6 +67,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps) {
     setRequestLocale(locale);
     const t = await getTranslations({ locale, namespace: 'Header' });
     const meta = await getTranslations({ locale, namespace: 'Meta' });
+    const films = await getTranslations({ locale, namespace: 'Films' });
 
     const jsonLd = {
         '@context': 'https://schema.org',
@@ -76,7 +78,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps) {
                 name: company.name,
                 legalName: company.name,
                 alternateName: company.brand,
-                url: `${siteUrl}/${locale}/`,
+                url: `${siteUrl}/cs/`,
                 description: meta('description'),
                 foundingDate: String(company.founded),
                 vatID: company.dic,
@@ -89,8 +91,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps) {
                     addressLocality: company.city,
                     addressCountry: company.country,
                 },
-                areaServed: ['CZ', 'SK'],
-                knowsAbout: ['ochranné fólie', 'ochrana sendvičových panelů', 'ochrana střešních plechů', 'ochrana stavebních povrchů'],
+                knowsAbout: [films('panelsTitle'), films('roofTitle'), films('buildTitle')],
                 contactPoint: {
                     '@type': 'ContactPoint',
                     contactType: 'sales',
@@ -102,7 +103,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps) {
             {
                 '@type': 'WebSite',
                 '@id': `${siteUrl}/#website`,
-                url: `${siteUrl}/`,
+                url: `${siteUrl}/cs/`,
                 name: company.name,
                 inLanguage: locale,
                 publisher: { '@id': `${siteUrl}/#organization` },
@@ -113,7 +114,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps) {
     return (
         <html lang={locale} suppressHydrationWarning>
             <body className={`${manrope.variable} flex min-h-screen flex-col overflow-x-hidden font-sans`}>
-                <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
+                <script dangerouslySetInnerHTML={{ __html: REVEAL_SCRIPT }} />
                 <a
                     href="#obsah"
                     className="sr-only rounded-full bg-ink px-5 py-3 text-sm font-bold text-white focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60]"

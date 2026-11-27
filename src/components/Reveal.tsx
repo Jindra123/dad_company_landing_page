@@ -1,6 +1,4 @@
-"use client";
-
-import { useEffect, useRef, type ReactNode } from 'react';
+import type { CSSProperties, ReactNode } from 'react';
 
 interface RevealProps {
     children: ReactNode;
@@ -9,35 +7,20 @@ interface RevealProps {
 }
 
 /**
- * Obsah jemně vyjede při prvním zobrazení. Animaci řídí CSS (.reveal v globals.css),
- * tady se jen přidá třída. Bez JavaScriptu je obsah vidět rovnou.
+ * Obal pro jemné vyjetí obsahu při prvním zobrazení.
+ * Animaci řídí CSS (.reveal v globals.css) a malý inline skript v layoutu
+ * (REVEAL_SCRIPT), který nezávisí na načtení Reactu. Bez JS je obsah vidět rovnou.
  */
 export default function Reveal({ children, delay = 0, className = '' }: RevealProps) {
-    const ref = useRef<HTMLDivElement>(null);
-
-    useEffect(() => {
-        const element = ref.current;
-        if (!element) return;
-        if (!('IntersectionObserver' in window)) {
-            element.classList.add('is-visible');
-            return;
-        }
-        const observer = new IntersectionObserver(
-            ([entry]) => {
-                if (entry.isIntersecting) {
-                    element.classList.add('is-visible');
-                    observer.disconnect();
-                }
-            },
-            { rootMargin: '0px 0px -60px 0px' },
-        );
-        observer.observe(element);
-        return () => observer.disconnect();
-    }, []);
-
     return (
-        <div ref={ref} className={`reveal ${className}`} style={{ '--d': `${delay}s` } as React.CSSProperties}>
+        <div className={`reveal ${className}`} style={{ '--d': `${delay}s` } as CSSProperties}>
             {children}
         </div>
     );
 }
+
+/**
+ * Přidá <html> třídu .js (skryje .reveal do zobrazení) a po načtení DOM sleduje,
+ * kdy se jednotlivé bloky dostanou do viewportu. Pokud cokoli selže, obsah zůstane viditelný.
+ */
+export const REVEAL_SCRIPT = `(function(){try{var d=document.documentElement;if(!('IntersectionObserver' in window))return;d.classList.add('js');document.addEventListener('DOMContentLoaded',function(){var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-visible');o.unobserve(e.target)}})},{rootMargin:'0px 0px -60px 0px'});document.querySelectorAll('.reveal').forEach(function(el){o.observe(el)})})}catch(e){document.documentElement.classList.remove('js')}})();`;

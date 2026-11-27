@@ -1,8 +1,8 @@
 "use client";
 
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 
-import { ArrowUpRight, Menu, X } from 'lucide-react';
+import { ArrowUpRight, Menu, Phone, X } from 'lucide-react';
 
 import Logo from '@/components/Logo';
 
@@ -11,6 +11,8 @@ interface HeaderBarProps {
     home: string;
     links: { label: string; href: string }[];
     cta: { label: string; href: string };
+    phone?: { label: string; href: string; action: string };
+    navLabel: string;
     menuLabel: string;
     languageLabel: string;
 }
@@ -20,9 +22,11 @@ const languages = [
     { code: 'en', name: 'English' },
 ];
 
-export default function HeaderBar({ locale, home, links, cta, menuLabel, languageLabel }: HeaderBarProps) {
+export default function HeaderBar({ locale, home, links, cta, phone, navLabel, menuLabel, languageLabel }: HeaderBarProps) {
     const [open, setOpen] = useState(false);
     const [scrolled, setScrolled] = useState(false);
+    const headerRef = useRef<HTMLElement>(null);
+    const buttonRef = useRef<HTMLButtonElement>(null);
 
     useEffect(() => {
         const onScroll = () => setScrolled(window.scrollY > 12);
@@ -34,10 +38,20 @@ export default function HeaderBar({ locale, home, links, cta, menuLabel, languag
     useEffect(() => {
         if (!open) return;
         const onKey = (event: KeyboardEvent) => {
-            if (event.key === 'Escape') setOpen(false);
+            if (event.key === 'Escape') {
+                setOpen(false);
+                buttonRef.current?.focus();
+            }
+        };
+        const onPointer = (event: PointerEvent) => {
+            if (!headerRef.current?.contains(event.target as Node)) setOpen(false);
         };
         window.addEventListener('keydown', onKey);
-        return () => window.removeEventListener('keydown', onKey);
+        document.addEventListener('pointerdown', onPointer);
+        return () => {
+            window.removeEventListener('keydown', onKey);
+            document.removeEventListener('pointerdown', onPointer);
+        };
     }, [open]);
 
     const close = () => setOpen(false);
@@ -64,6 +78,7 @@ export default function HeaderBar({ locale, home, links, cta, menuLabel, languag
 
     return (
         <header
+            ref={headerRef}
             className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
                 scrolled || open
                     ? 'border-b border-slate-200/70 bg-paper/90 shadow-sm backdrop-blur-lg'
@@ -75,7 +90,7 @@ export default function HeaderBar({ locale, home, links, cta, menuLabel, languag
                     <Logo />
                 </a>
 
-                <nav className="hidden items-center gap-8 md:flex">
+                <nav aria-label={navLabel} className="hidden items-center gap-8 md:flex">
                     {links.map((link) => (
                         <a
                             key={link.href}
@@ -90,11 +105,22 @@ export default function HeaderBar({ locale, home, links, cta, menuLabel, languag
 
                 <div className="flex items-center gap-3">
                     <div className="hidden sm:block">{switcher}</div>
+                    {phone && (
+                        <a
+                            href={phone.href}
+                            aria-label={`${phone.action} ${phone.label}`}
+                            className="hidden items-center gap-2 text-sm font-bold text-ink transition-colors hover:text-film-700 lg:flex"
+                        >
+                            <Phone size={16} aria-hidden="true" className="text-film-600" />
+                            {phone.label}
+                        </a>
+                    )}
                     <a href={cta.href} className="btn-primary hidden !min-h-0 !px-5 !py-2.5 md:inline-flex">
                         {cta.label}
                         <ArrowUpRight size={16} strokeWidth={2.5} aria-hidden="true" />
                     </a>
                     <button
+                        ref={buttonRef}
                         type="button"
                         className="flex h-11 w-11 items-center justify-center rounded-full border border-slate-200 bg-white text-ink md:hidden"
                         aria-label={menuLabel}
@@ -113,7 +139,7 @@ export default function HeaderBar({ locale, home, links, cta, menuLabel, languag
                 inert={!open}
             >
                 <div className="overflow-hidden">
-                    <nav className="container-page flex flex-col gap-1 pb-6 pt-2">
+                    <nav aria-label={navLabel} className="container-page flex flex-col gap-1 pb-6 pt-2">
                         {links.map((link) => (
                             <a
                                 key={link.href}
@@ -124,6 +150,15 @@ export default function HeaderBar({ locale, home, links, cta, menuLabel, languag
                                 {link.label}
                             </a>
                         ))}
+                        {phone && (
+                            <a
+                                href={phone.href}
+                                className="flex items-center gap-3 rounded-xl px-3 py-3 text-lg font-bold text-film-700 hover:bg-white"
+                            >
+                                <Phone size={18} aria-hidden="true" />
+                                {phone.label}
+                            </a>
+                        )}
                         <div className="mt-3 flex flex-wrap items-center justify-between gap-3 px-3">
                             {switcher}
                             <a href={cta.href} onClick={close} className="btn-primary">

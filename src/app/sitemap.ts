@@ -14,11 +14,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     return pages.flatMap((page) =>
         routing.locales.map((locale) => ({
             url: `${siteUrl}/${locale}${page.path}`,
-            priority: locale === routing.defaultLocale ? page.priority : page.priority * 0.8,
+            lastModified: new Date(),
+            priority: Math.round((locale === routing.defaultLocale ? page.priority : page.priority * 0.8) * 10) / 10,
             alternates: {
-                languages: Object.fromEntries(
-                    routing.locales.map((alt) => [alt, `${siteUrl}/${alt}${page.path}`]),
-                ),
+                languages: {
+                    ...Object.fromEntries(routing.locales.map((alt) => [alt, `${siteUrl}/${alt}${page.path}`])),
+                    'x-default': `${siteUrl}/${routing.defaultLocale}${page.path}`,
+                },
             },
         })),
     );

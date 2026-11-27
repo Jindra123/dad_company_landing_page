@@ -7,18 +7,20 @@
   "Header": {
     "skip": "Přeskočit na obsah",
     "films": "Fólie",
-    "lifecycle": "Ochrana",
+    "lifecycle": "Postup",
     "about": "O nás",
     "contact": "Kontakt",
     "cta": "Poptat fólie",
     "menu": "Menu",
-    "language": "Jazyk webu"
+    "language": "Jazyk webu",
+    "mainNav": "Hlavní navigace",
+    "phoneLabel": "Zavolat"
   },
   "Hero": {
     "eyebrow": "Ochranné samolepicí fólie v rolích · B2B",
     "title1": "Ochranné fólie",
     "title2": "od výroby až po montáž.",
-    "description": "Dodáváme ochranné samolepicí fólie pro sendvičové panely, střešní plechy a stavební povrchy. Lakovaný plech, sklo i hotová podlaha tak dorazí k zákazníkovi ve stavu, v jakém opustily výrobu.",
+    "description": "Dodáváme ochranné samolepicí fólie v rolích pro sendvičové panely, střešní plechy a stavební povrchy. Lakované panely a plechy chrání od výrobní linky po montáž, sklo, stěny a podlahy během dokončovacích prací. Méně škrábanců, méně oprav, méně reklamací.",
     "primary": "Poptat fólie",
     "secondary": "Co chráníme",
     "fact1": "Na trhu od roku 2001",
@@ -30,7 +32,7 @@
   },
   "Films": {
     "eyebrow": "Co chráníme",
-    "title": "Tři obory, jeden cíl: povrch bez poškození",
+    "title": "Ochranné fólie na panely, plechy a stavební povrchy",
     "description": "Specializujeme se na ochranu povrchů ve stavebnictví. Fólie dodáváme v rolích přímo výrobcům, zpracovatelům a stavebním firmám.",
     "panelsTitle": "Sendvičové panely",
     "panelsText": "Chrání lakovaný povrch střešních i stěnových panelů od výrobní linky přes řezání a manipulaci až po montáž na stavbě.",
@@ -39,7 +41,7 @@
     "roofText": "Hlídají lakování trapézových plechů a plechových krytin při profilování, stohování, dopravě i pokládce.",
     "roofPoints": "Trapézové a vlnité plechy|Plechové tašky a falcované krytiny|Lakované i pozinkované povrchy",
     "buildTitle": "Stavební povrchy",
-    "buildText": "Dočasně chrání hotové povrchy během dokončovacích prací, abyste stavbu předávali bez oprav a reklamací.",
+    "buildText": "Dočasně chrání hotové povrchy během dokončovacích prací a snižuje riziko oprav a reklamací při předání stavby.",
     "buildPoints": "Sklo, okna a výplně|Stěny, obklady a nábytek|Podlahy během dokončovacích prací",
     "note": "Nevíte, jakou fólii pro váš povrch zvolit?",
     "noteLink": "Poradíme vám"
@@ -47,7 +49,7 @@
   "Lifecycle": {
     "eyebrow": "Ochrana po celou cestu",
     "title": "Od výrobní linky až na stavbu",
-    "description": "Povrch se nejčastěji poškodí tam, kde se s ním manipuluje. Fólie ho proto chrání ve všech fázích, dokud ji na místě určení nesloupnete.",
+    "description": "Povrch se nejčastěji poškodí tam, kde se s ním manipuluje. Fólie ho proto chrání ve všech fázích až do montáže. UV odolnost fólie volíme podle toho, jak dlouho bude povrch venku.",
     "step1Title": "Výroba",
     "step1Text": "Fólii nalepíte hned na výrobní lince. Povrch je chráněný při řezání, ohýbání a profilování.",
     "step2Title": "Skladování",
@@ -55,7 +57,7 @@
     "step3Title": "Přeprava",
     "step3Text": "Při nakládce, převozu a vykládce chrání fólie povrch před škrábanci a otěrem.",
     "step4Title": "Instalace",
-    "step4Text": "Fólie zůstává na povrchu i během montáže. Sloupnete ji až ve chvíli, kdy je hotovo."
+    "step4Text": "Fólie chrání povrch i při montáži. Sundejte ji hned po instalaci, nejpozději v době, kterou doporučí výrobce panelu nebo fólie."
   },
   "About": {
     "eyebrow": "O nás",
@@ -64,10 +66,10 @@
     "p2": "Neprodáváme z regálu. Nejdřív zjistíme, jaký povrch chráníte, jak dlouho a v jakých podmínkách, a podle toho doporučíme fólii. Jednáte přímo s člověkem, který fóliím rozumí.",
     "stat1Value": "2001",
     "stat1Label": "na trhu od roku",
-    "stat2Value": "B2B",
-    "stat2Label": "dodáváme výhradně firmám",
-    "stat3Value": "Role",
-    "stat3Label": "fólie dodáváme v rolích"
+    "stat2Value": "3 obory",
+    "stat2Label": "panely, plechy a stavby",
+    "stat3Value": "Zlín",
+    "stat3Label": "česká firma se sídlem ve Zlíně"
   },
   "Contact": {
     "eyebrow": "Poptávka",
@@ -86,7 +88,8 @@
     "legal": "{name}, se sídlem {address}, IČO {ico}, DIČ {dic}, zapsaná v obchodním rejstříku vedeném Krajským soudem v Brně, oddíl {section}, vložka {insert}.",
     "privacy": "Ochrana osobních údajů",
     "rights": "Všechna práva vyhrazena.",
-    "top": "Nahoru"
+    "top": "Nahoru",
+    "nav": "Navigace v patičce"
   },
   "Privacy": {
     "metaTitle": "Ochrana osobních údajů | BADESA",
@@ -96,14 +99,15 @@
     "s1Title": "Správce",
     "s1Text": "Správcem osobních údajů je {name}, se sídlem {address}, IČO {ico}. Kontakt: {email}, {phone}.",
     "s2Title": "Jaké údaje zpracováváme a proč",
-    "s2Text": "Pokud nás kontaktujete e-mailem nebo telefonicky, zpracováváme údaje, které nám sdělíte (jméno, firma, e-mail, telefon a obsah poptávky), abychom mohli poptávku vyřídit, připravit nabídku a případně uzavřít a plnit smlouvu. Právním základem je jednání o smlouvě a její plnění a náš oprávněný zájem na komunikaci s obchodními partnery (čl. 6 odst. 1 písm. b) a f) GDPR).",
+    "s2Text": "Pokud nás kontaktujete e-mailem nebo telefonicky, zpracováváme údaje, které nám sdělíte (jméno, firma, e-mail, telefon a obsah poptávky), abychom mohli poptávku vyřídit, připravit nabídku a případně uzavřít a plnit smlouvu. Právním základem je jednání o smlouvě a její plnění a náš oprávněný zájem na komunikaci s obchodními partnery (čl. 6 odst. 1 písm. b) a f) GDPR). Poskytnutí údajů je dobrovolné, bez kontaktních údajů ale poptávku nemůžeme vyřídit.",
     "s3Title": "Jak dlouho údaje uchováváme",
-    "s3Text": "Údaje z poptávky uchováváme po dobu jednání a nejdéle 3 roky od poslední komunikace. Údaje potřebné pro účetnictví a daně uchováváme po dobu stanovenou zákonem.",
+    "s3Text": "Údaje z poptávky uchováváme po dobu jednání a nejdéle 3 roky od poslední komunikace. Údaje potřebné pro účetnictví a daně uchováváme po dobu stanovenou zákonem. Technické záznamy o přístupu na web uchovává provozovatel hostingu jen krátkodobě.",
     "s4Title": "Komu údaje předáváme",
-    "s4Text": "Údaje neprodáváme ani nepředáváme třetím stranám pro marketing. Mohou je zpracovávat naši dodavatelé technických služeb, například poskytovatel e-mailu a provozovatel hostingu tohoto webu, který může krátkodobě ukládat technické záznamy o přístupu včetně IP adresy.",
+    "s4Text": "Údaje neprodáváme ani nepředáváme třetím stranám pro marketing. Zpracovávají je naši dodavatelé technických služeb: poskytovatel e-mailu Seznam.cz, a.s. a provozovatel hostingu tohoto webu Render Services, Inc. (USA). Hosting při každé návštěvě automaticky zaznamenává technické údaje včetně IP adresy, a to pro zajištění bezpečnosti a provozu webu na základě oprávněného zájmu (čl. 6 odst. 1 písm. f) GDPR). Předání do USA probíhá jen se zárukami podle kapitoly V GDPR, například na základě standardních smluvních doložek EU.",
     "s5Title": "Cookies",
     "s5Text": "Tento web nepoužívá cookies ani analytické a reklamní nástroje.",
     "s6Title": "Vaše práva",
-    "s6Text": "Máte právo na přístup ke svým údajům, jejich opravu, výmaz, omezení zpracování a vznést námitku proti zpracování. Stačí nám napsat. Máte také právo podat stížnost u Úřadu pro ochranu osobních údajů (www.uoou.cz)."
+    "s6Text": "Máte právo na přístup ke svým údajům, jejich opravu, výmaz, omezení zpracování, přenositelnost a vznést námitku proti zpracování. Stačí nám napsat. K automatizovanému rozhodování ani profilování nedochází. Máte také právo podat stížnost u Úřadu pro ochranu osobních údajů (www.uoou.cz).",
+    "description": "Jak BADESA s.r.o. zpracovává osobní údaje při vyřizování poptávek a provozu webu."
   }
 }
