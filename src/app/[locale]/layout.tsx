@@ -94,7 +94,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps) {
                     addressLocality: company.city,
                     addressCountry: company.country,
                 },
-                knowsAbout: filmSegments[variant].map((segment) => films(`${segment.key}Title`)),
+                knowsAbout: filmSegments.map((segment) => films(`${segment.key}Title`)),
                 contactPoint: {
                     '@type': 'ContactPoint',
                     contactType: 'sales',

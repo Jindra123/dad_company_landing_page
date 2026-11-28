@@ -152,6 +152,65 @@
   height: var(--peel);
 }
 
+/* ------------------------------------------------------------------ */
+/* Úvodní fotka webu o panelech: přiblížení, kartička se skladbou panelu */
+/* a postupné vykreslení vrstev. Bez JS je vše rovnou vidět.            */
+/* ------------------------------------------------------------------ */
+.pv-photo {
+  transition:
+    transform 1.6s cubic-bezier(0.22, 1, 0.36, 1) 0.1s,
+    opacity 0.9s ease 0.1s;
+}
+
+.pv-card,
+.pv-pop {
+  transition:
+    transform 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.6s,
+    opacity 0.6s ease 0.6s;
+}
+
+.pv-pop {
+  transition-delay: 0.9s;
+}
+
+.pv-bar {
+  transform-origin: left center;
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1) calc(1s + var(--i) * 0.15s);
+}
+
+.js .pv:not(.is-visible) .pv-photo {
+  opacity: 0;
+  transform: scale(1.12);
+}
+
+.js .pv:not(.is-visible) .pv-card {
+  opacity: 0;
+  transform: translateY(24px);
+}
+
+.js .pv:not(.is-visible) .pv-pop {
+  opacity: 0;
+  transform: scale(0.7);
+}
+
+.js .pv:not(.is-visible) .pv-bar {
+  transform: scaleX(0);
+}
+
+/* Barvy vrstev: lakovaný plech s vlnami, PIR jádro, vnitřní plech */
+.pv-bar-skin {
+  background: repeating-linear-gradient(90deg, #46505c 0 6px, #707c8b 6px 8px, #323942 8px 10px);
+}
+
+.pv-bar-core {
+  background: linear-gradient(180deg, #f2d374, #ddb64f);
+}
+
+.pv-bar-liner {
+  background: linear-gradient(180deg, #eef1f4, #cbd3db);
+  box-shadow: inset 0 0 0 1px #cbd3db;
+}
+
 @keyframes sheen {
   0%, 60% { transform: translateX(-120%) skewX(-20deg); }
   100% { transform: translateX(320%) skewX(-20deg); }
@@ -239,6 +298,10 @@
     animation: none;
   }
 
+  .pv-photo,
+  .pv-card,
+  .pv-pop,
+  .pv-bar,
   .peel,
   .js .reveal,
   .js .reveal .draw-line {

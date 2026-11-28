@@ -1,19 +1,19 @@
 import type { CSSProperties } from 'react';
 
-import { ArrowUpRight, Layers, Ruler, Sticker, Sun } from 'lucide-react';
+import { ArrowUpRight, Flame, Layers, Palette, Ruler } from 'lucide-react';
 import { useTranslations } from 'next-intl';
 
 import Reveal from '@/components/Reveal';
 
-/** Panely: podle čeho vybíráme fólii (lepivost, UV, šířka role, tloušťka). */
+/** Web o panelech: podle čeho vybíráme panel (tloušťka, jádro, barva, délka). */
 export default function Choice() {
     const t = useTranslations('Choice');
 
     const items = [
-        { icon: Sticker, title: t('item1Title'), text: t('item1Text') },
-        { icon: Sun, title: t('item2Title'), text: t('item2Text') },
-        { icon: Ruler, title: t('item3Title'), text: t('item3Text') },
-        { icon: Layers, title: t('item4Title'), text: t('item4Text') },
+        { icon: Layers, title: t('item1Title'), text: t('item1Text') },
+        { icon: Flame, title: t('item2Title'), text: t('item2Text') },
+        { icon: Palette, title: t('item3Title'), text: t('item3Text') },
+        { icon: Ruler, title: t('item4Title'), text: t('item4Text') },
     ];
 
     return (

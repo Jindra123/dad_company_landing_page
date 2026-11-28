@@ -1,7 +1,9 @@
 import { ArrowDown, ArrowUpRight } from 'lucide-react';
 import { useTranslations } from 'next-intl';
 
+import PanelPhoto from '@/components/PanelPhoto';
 import PeelSheet from '@/components/PeelSheet';
+import { anchors, variant } from '@/config/site';
 
 const delay = (seconds: number) => ({ '--d': `${seconds}s` }) as React.CSSProperties;
 
@@ -40,7 +42,7 @@ export default function Hero() {
                             {t('primary')}
                             <ArrowUpRight size={16} strokeWidth={2.5} aria-hidden="true" />
                         </a>
-                        <a href="#folie" className="btn-ghost">
+                        <a href={`#${anchors.films}`} className="btn-ghost">
                             {t('secondary')}
                             <ArrowDown size={16} strokeWidth={2.5} aria-hidden="true" />
                         </a>
@@ -59,7 +61,16 @@ export default function Hero() {
                     </ul>
                 </div>
 
-                <PeelSheet label={t('visualLabel')} filmLabel={t('filmLabel')} surfaceLabel={t('surfaceLabel')} />
+                {variant === 'panels' ? (
+                    <PanelPhoto
+                        alt={t('visualLabel')}
+                        badge={t('surfaceLabel')}
+                        stackTitle={t('stackTitle')}
+                        layers={[t('layer1'), t('layer2'), t('layer3')]}
+                    />
+                ) : (
+                    <PeelSheet label={t('visualLabel')} filmLabel={t('filmLabel')} surfaceLabel={t('surfaceLabel')} />
+                )}
             </div>
         </section>
     );

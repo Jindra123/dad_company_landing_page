@@ -11,10 +11,14 @@ Ze stejného kódu vznikají dva weby:
 | Web | Varianta | Texty |
 | --- | --- | --- |
 | www.badesa.cz – všechny obory | `main` (výchozí) | `messages/cs.json`, `messages/en.json` |
-| panely.badesa.cz – fólie na sendvičové panely | `panels` | navíc `messages/panels/*.json` (přepisují jen odlišné texty) |
+| panely.badesa.cz – prodej sendvičových panelů | `panels` | navíc `messages/panels/*.json` (přepisují jen odlišné texty) |
 
 Variantu určuje proměnná `NEXT_PUBLIC_SITE_VARIANT` při sestavení. Sekce, odkazy v menu a karty
 jednotlivých variant jsou v `src/config/site.ts`.
+
+Fotky webu o panelech (`public/panely/`) jsou zatím ilustrační z [Pexels](https://www.pexels.com/license/)
+(licence dovoluje komerční použití bez uvedení autora): hala 20170984, střecha 18275847,
+stěna 35414718, fasáda 34583793. Nahraďte je vlastními fotkami se stejným názvem souboru.
 
 ## Spuštění
 

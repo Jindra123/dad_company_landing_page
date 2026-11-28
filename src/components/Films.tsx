@@ -2,14 +2,14 @@ import { ArrowUpRight, Check } from 'lucide-react';
 import { useTranslations } from 'next-intl';
 
 import Reveal from '@/components/Reveal';
-import { filmSegments, variant } from '@/config/site';
+import { anchors, filmSegments } from '@/config/site';
 
+/** Karty oborů (web o fóliích) nebo sortimentu panelů (web o panelech). */
 export default function Films() {
     const t = useTranslations('Films');
-    const segments = filmSegments[variant];
 
     return (
-        <section id="folie" className="py-24 md:py-32">
+        <section id={anchors.films} className="py-24 md:py-32">
             <div className="container-page">
                 <Reveal className="max-w-2xl">
                     <p className="eyebrow mb-4">{t('eyebrow')}</p>
@@ -18,14 +18,32 @@ export default function Films() {
                 </Reveal>
 
                 <div className="mt-14 grid gap-6 md:grid-cols-3">
-                    {segments.map((segment, index) => (
+                    {filmSegments.map((segment, index) => (
                         <Reveal key={segment.key} delay={index * 0.1} className="h-full">
                             <article className="group flex h-full flex-col overflow-hidden rounded-3xl border border-slate-200 bg-white transition-all duration-300 motion-safe:hover:-translate-y-1.5 hover:border-film-200 hover:shadow-xl hover:shadow-film-900/10">
-                                <div className={`peel peel-card relative h-48 overflow-hidden ${segment.surface}`} aria-hidden="true">
-                                    <div className="peel-film film absolute inset-0" />
-                                    <div className="peel-corner absolute right-0 top-0 drop-shadow-[-8px_10px_10px_rgba(10,18,34,0.3)]">
-                                        <div className="film-back h-full w-full rounded-bl-xl [clip-path:polygon(0_0,100%_100%,0_100%)]" />
-                                    </div>
+                                <div className="relative h-48 overflow-hidden" aria-hidden="true">
+                                    {segment.photo ? (
+                                        <>
+                                            {/* eslint-disable-next-line @next/next/no-img-element -- statický export */}
+                                            <img
+                                                src={segment.photo}
+                                                alt=""
+                                                width={900}
+                                                height={600}
+                                                loading="lazy"
+                                                decoding="async"
+                                                className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 ease-out motion-safe:group-hover:scale-105"
+                                            />
+                                            <div className="absolute inset-0 bg-gradient-to-t from-ink/30 to-transparent" />
+                                        </>
+                                    ) : (
+                                        <div className={`peel peel-card absolute inset-0 ${segment.surface}`}>
+                                            <div className="peel-film film absolute inset-0" />
+                                            <div className="peel-corner absolute right-0 top-0 drop-shadow-[-8px_10px_10px_rgba(10,18,34,0.3)]">
+                                                <div className="film-back h-full w-full rounded-bl-xl [clip-path:polygon(0_0,100%_100%,0_100%)]" />
+                                            </div>
+                                        </div>
+                                    )}
                                     <span className="absolute left-5 top-5 flex h-9 w-9 items-center justify-center rounded-full bg-white text-sm font-extrabold text-ink shadow-md">
                                         0{index + 1}
                                     </span>

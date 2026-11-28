@@ -1,20 +1,26 @@
-import { Factory, Hammer, Truck, Warehouse } from 'lucide-react';
+import { Calculator, ClipboardList, Factory, Hammer, Truck, Warehouse } from 'lucide-react';
 import { useTranslations } from 'next-intl';
 
 import Reveal from '@/components/Reveal';
+import { anchors, variant } from '@/config/site';
+
+/** Fólie: cesta povrchu od výroby po montáž. Panely: jak probíhá dodávka. */
+const icons = {
+    main: [Factory, Warehouse, Truck, Hammer],
+    panels: [ClipboardList, Calculator, Factory, Truck],
+}[variant];
 
 export default function Lifecycle() {
     const t = useTranslations('Lifecycle');
 
-    const steps = [
-        { icon: Factory, title: t('step1Title'), text: t('step1Text') },
-        { icon: Warehouse, title: t('step2Title'), text: t('step2Text') },
-        { icon: Truck, title: t('step3Title'), text: t('step3Text') },
-        { icon: Hammer, title: t('step4Title'), text: t('step4Text') },
-    ];
+    const steps = icons.map((icon, index) => ({
+        icon,
+        title: t(`step${index + 1}Title`),
+        text: t(`step${index + 1}Text`),
+    }));
 
     return (
-        <section id="ochrana" className="on-dark relative overflow-hidden bg-ink py-24 text-slate-300 md:py-32">
+        <section id={anchors.lifecycle} className="on-dark relative overflow-hidden bg-ink py-24 text-slate-300 md:py-32">
             <div
                 className="pointer-events-none absolute -left-32 top-0 h-96 w-96 rounded-full bg-film-600/25 blur-[120px]"
                 aria-hidden="true"

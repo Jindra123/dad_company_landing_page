@@ -1,92 +1,103 @@
 {
   "Meta": {
-    "title": "Ochranná fólie na sendvičové panely v rolích | BADESA",
-    "description": "Ochranné samolepicí fólie v rolích pro výrobce sendvičových panelů. Chrání lakovaný povrch střešních, stěnových i fasádních panelů při výrobě, skladování, přepravě a montáži. BADESA ze Zlína, od roku 2001.",
-    "ogAlt": "BADESA – ochranná fólie na sendvičové panely",
-    "siteName": "BADESA – fólie na sendvičové panely"
+    "title": "Sendvičové panely pro střechy a fasády | BADESA",
+    "description": "Prodej střešních, stěnových a fasádních sendvičových panelů s jádrem PIR nebo z minerální vaty. Pomůžeme s výběrem a připravíme nabídku podle vašeho projektu. BADESA s.r.o., Zlín.",
+    "ogAlt": "BADESA – sendvičové panely pro střechy a fasády",
+    "siteName": "BADESA – sendvičové panely"
   },
   "Header": {
-    "films": "Panely",
-    "choice": "Výběr fólie",
-    "lifecycle": "Postup",
+    "films": "Sortiment",
+    "choice": "Výběr panelu",
+    "lifecycle": "Dodávka",
     "faq": "Otázky",
-    "cta": "Poptat fólii"
+    "cta": "Poptat panely"
   },
   "Hero": {
-    "eyebrow": "Fólie pro sendvičové panely · B2B v rolích",
-    "title1": "Ochranná fólie na sendvičové panely",
-    "title2": "od linky až po montáž.",
-    "description": "Dodáváme ochranné samolepicí fólie v rolích výrobcům a zpracovatelům sendvičových panelů. Fólie chrání lakovaný plech při řezání, stohování, přepravě i montáži, takže panel dorazí na stavbu ve stavu, v jakém opustil výrobu.",
-    "primary": "Poptat fólii",
-    "secondary": "Pro jaké panely",
-    "fact1": "Na trhu od roku 2001",
-    "fact2": "Fólie v rolích pro výrobní linky",
-    "fact3": "Doporučíme fólii k vašemu laku",
-    "surfaceLabel": "Lak panelu bez škrábanců"
+    "eyebrow": "Sendvičové panely · prodej pro stavby",
+    "title1": "Sendvičové panely",
+    "title2": "pro střechy a fasády.",
+    "description": "Dodáváme střešní, stěnové a fasádní sendvičové panely pro haly, sklady i komerční stavby. Pomůžeme vybrat tloušťku, jádro i barvu a připravíme nabídku podle vašeho projektu.",
+    "primary": "Poptat panely",
+    "secondary": "Sortiment",
+    "fact1": "Ve stavebnictví od roku 2001",
+    "fact2": "Panely podle vašeho projektu",
+    "fact3": "Nabídka podle výkresu",
+    "visualLabel": "Průmyslová hala opláštěná sendvičovými panely",
+    "surfaceLabel": "Délky podle projektu",
+    "stackTitle": "Skladba panelu",
+    "layer1": "Lakovaný ocelový plech",
+    "layer2": "Izolační jádro PIR nebo minerální vata",
+    "layer3": "Vnitřní plech"
   },
   "Films": {
-    "eyebrow": "Pro jaké panely",
-    "title": "Fólie na střešní, stěnové i fasádní panely",
-    "description": "Každý panel se poškodí jinde. Střešní při chůzi a kotvení, fasádní už drobnou rýhou na pohledové ploše. Fólii proto volíme podle typu panelu a jeho povrchu.",
+    "eyebrow": "Sortiment",
+    "title": "Střešní, stěnové i fasádní sendvičové panely",
+    "description": "Panely pro zateplené střechy a stěny hal, skladů, výrobních i komerčních objektů. Skladbu volíme podle izolace, požární odolnosti a vzhledu, který stavba potřebuje.",
     "roofTitle": "Střešní panely",
-    "roofText": "Chrání lak profilovaných střešních panelů při stohování, převozu i pokládce, kdy se po nich chodí a kotví se.",
-    "roofPoints": "Ochrana při chůzi a kotvení|Trapézové i hladké profily|Na skladě, v kamionu i na střeše",
-    "wallTitle": "Stěnové a fasádní panely",
-    "wallText": "Na pohledových plochách fasády je vidět každý škrábanec. Fólie drží lak čistý až do předání stavby.",
-    "wallPoints": "Hladké i mikroprofilované povrchy|Pohledové plochy fasád|Méně oprav a reklamací při předání",
-    "cutTitle": "Řezání a úpravy",
-    "cutText": "Řežete panely na míru nebo je upravujete až na stavbě? Fólie chrání lak před třískami a odřením i při opracování.",
-    "cutPoints": "Řezání na míru ve výrobě|Úpravy a prostupy na stavbě|Ochrana před třískami z řezu",
-    "note": "Nevíte, jakou fólii na váš panel zvolit?"
+    "roofText": "Panely s trapézovým profilem pro zateplené střechy. Vrchní profil zpevňuje panel a pomáhá odvádět vodu.",
+    "roofPoints": "Trapézový profil vrchního plechu|Jádro PIR nebo minerální vata|Haly, sklady a zemědělské stavby",
+    "wallTitle": "Stěnové panely",
+    "wallText": "Rychlá a pevná obálka budovy. Stěnové panely tvoří vnější plášť i vnitřní povrch zároveň.",
+    "wallPoints": "Obvodové i vnitřní stěny|Montáž bez mokrých procesů|Výrobní a skladové objekty",
+    "facadeTitle": "Fasádní panely",
+    "facadeText": "Pro stavby, kde rozhoduje vzhled. Hladký nebo jemně profilovaný povrch dává fasádě čistý, moderní vzhled.",
+    "facadePoints": "Hladký i jemně profilovaný povrch|Čistý vzhled fasády|Obchodní a administrativní budovy",
+    "note": "Nevíte, jaký panel na vaši stavbu zvolit?",
+    "noteLink": "Poradíme vám"
   },
   "Choice": {
-    "eyebrow": "Výběr fólie",
-    "title": "Fólii vybereme podle vašeho panelu",
-    "description": "Jedna fólie na všechny panely neexistuje. Podle laku, profilu a toho, jak dlouho bude panel venku, doporučíme vhodné parametry.",
+    "eyebrow": "Výběr panelu",
+    "title": "Pomůžeme vybrat správný panel",
+    "description": "Skladba panelu ovlivní izolaci, požární odolnost i vzhled stavby. Projdeme s vámi projekt a doporučíme panely, které mu odpovídají.",
     "cta": "Poradit s výběrem",
-    "item1Title": "Lepivost",
-    "item1Text": "Fólie musí na panelu spolehlivě držet při manipulaci a po montáži jít sundat bez zbytků lepidla. Volíme ji podle typu a struktury laku.",
-    "item2Title": "UV odolnost",
-    "item2Text": "Řídí se tím, jak dlouho bude panel s fólií venku, na skladě i na stavbě, než se fólie sundá.",
-    "item3Title": "Šířka role",
-    "item3Text": "Šířku role volíme podle šířky panelu a vaší výrobní linky, aby se fólie aplikovala bez zbytečného odpadu.",
-    "item4Title": "Tloušťka fólie",
-    "item4Text": "Silnější fólie lépe snese hrubou manipulaci, tenčí se snáz přizpůsobí profilovanému povrchu."
+    "item1Title": "Tloušťka a izolace",
+    "item1Text": "Tloušťku volíme podle požadované tepelné izolace stavby a podle vzdálenosti mezi nosnými prvky.",
+    "item2Title": "Izolační jádro",
+    "item2Text": "PIR pro nejlepší izolaci při nízké hmotnosti, minerální vata tam, kde rozhoduje požární odolnost.",
+    "item3Title": "Barva a povrch",
+    "item3Text": "Odstín a povrch plechu sladíme se vzhledem stavby, od střechy po fasádu.",
+    "item4Title": "Délka panelů",
+    "item4Text": "Délky navrhneme podle projektu, aby se na stavbě co nejméně řezalo a vznikalo méně odpadu."
   },
   "Lifecycle": {
-    "title": "Od výrobní linky až na střechu a fasádu",
-    "description": "Panel se nejčastěji poškodí tam, kde se s ním manipuluje. Fólie ho proto chrání ve všech fázích až do montáže.",
-    "step1Text": "Fólii nalepíte hned na výrobní lince. Lak je chráněný při řezání a balení.",
-    "step2Text": "Stohované panely se o sebe neodírají a do balíků se nedostane prach ani nečistoty.",
-    "step3Text": "Při nakládce, převozu a vykládce chrání fólie lak před otěrem a škrábanci.",
-    "step4Title": "Montáž",
-    "step4Text": "Fólie chrání panel i při montáži. Sundejte ji hned po instalaci, nejpozději v době, kterou doporučí výrobce panelu nebo fólie."
+    "eyebrow": "Jak to probíhá",
+    "title": "Od poptávky až na stavbu",
+    "description": "Pošlete nám, co stavíte. Postaráme se o výběr panelů, nabídku i dodání.",
+    "step1Title": "Poptávka",
+    "step1Text": "Pošlete výkres, výpis panelů nebo jen rozměry a typ stavby.",
+    "step2Title": "Nabídka",
+    "step2Text": "Doporučíme vhodné panely, spočítáme množství a připravíme přehlednou nabídku.",
+    "step3Title": "Výroba",
+    "step3Text": "Panely se vyrábějí na zakázku v délkách a barvě podle vaší objednávky.",
+    "step4Title": "Dodání",
+    "step4Text": "Domluvíme termín a dopravu panelů na stavbu."
   },
   "About": {
-    "p1": "BADESA s.r.o. působí na českém trhu od roku 2001. Dodáváme ochranné samolepicí fólie v rolích výrobcům, zpracovatelům a montážním firmám, pro které je poškrábaný panel reklamace navíc.",
-    "stat2Value": "Role",
-    "stat2Label": "pro výrobní linky"
+    "p1": "BADESA s.r.o. působí ve stavebnictví od roku 2001. Kromě ochranných fólií dodáváme i sendvičové panely pro střechy a fasády hal, skladů a dalších staveb.",
+    "p2": "Neprodáváme naslepo z katalogu. Projdeme s vámi projekt, doporučíme vhodné panely a připravíme přehlednou nabídku. Jednáte přímo s člověkem, který panelům rozumí.",
+    "stat2Value": "Na míru",
+    "stat2Label": "délky podle projektu"
   },
   "Faq": {
     "eyebrow": "Časté otázky",
     "title": "Na co se ptáte nejčastěji",
-    "q1": "Jak dlouho může fólie zůstat na panelu?",
-    "a1": "Záleží na UV odolnosti fólie a na tom, jestli panel stojí venku. Fólii vybíráme podle toho, jak dlouho bude panel na skladě a na stavbě. Obecně platí: sundejte ji hned po montáži a nenechávejte ji na slunci déle, než doporučí výrobce.",
-    "q2": "Zůstanou po sundání fólie zbytky lepidla?",
-    "a2": "Když je fólie správně vybraná k laku a nesundává se pozdě, odlepí se čistě. Proto se ptáme na typ laku a na to, jak dlouho má fólie na panelu zůstat.",
-    "q3": "Hodí se fólie i na profilované střešní panely?",
-    "a3": "Ochranné fólie se běžně používají na hladké, mikroprofilované i trapézové povrchy. Vhodný typ doporučíme podle profilu a laku vašich panelů.",
-    "q4": "Co potřebujete k přípravě nabídky?",
-    "a4": "Typ panelu a laku, šířku role, přibližný odběr a jak dlouho má fólie na panelu zůstat. Stačí zavolat nebo napsat, zbytek doladíme spolu."
+    "q1": "Co potřebujete k nacenění panelů?",
+    "a1": "Ideálně výkres nebo výpis panelů. Stačí ale i typ stavby, rozměry stěn a střechy, požadovaná tloušťka nebo izolace, barva a místo dodání.",
+    "q2": "Jaký je rozdíl mezi jádrem PIR a minerální vatou?",
+    "a2": "PIR lépe izoluje při stejné tloušťce a panel je lehčí. Minerální vata je nehořlavá, proto se volí tam, kde jsou vyšší požadavky na požární odolnost. Pomůžeme vybrat podle projektu.",
+    "q3": "Dodáte panely v délce na míru?",
+    "a3": "Sendvičové panely se vyrábějí na zakázku, délku proto volíte podle projektu. Maximální délku ověříme podle typu panelu a možností dopravy.",
+    "q4": "Jak je chráněný povrch panelů při dopravě a montáži?",
+    "a4": "Lakovaný povrch chrání ochranná fólie, kterou po montáži sundejte. Ochranné fólie jsou náš druhý obor, takže víme, na co si dát pozor."
   },
   "Contact": {
-    "title": "Pošlete poptávku fólie na panely",
-    "checklist": "Typ panelu (střešní, stěnový, fasádní)|Typ a strukturu laku|Šířku role a přibližný odběr|Jak dlouho bude panel s fólií venku",
-    "mailSubject": "Poptávka fólie na sendvičové panely",
-    "mailBody": "Dobrý den,\n\nposílám poptávku ochranné fólie na sendvičové panely.\n\nTyp panelu:\nLak / povrch:\nŠířka role:\nOdběr:\nDoba na panelu / venku:\n\nFirma a kontakt:\n"
+    "title": "Pošlete poptávku panelů, připravíme nabídku",
+    "checklist": "Typ panelů (střešní, stěnové, fasádní)|Tloušťku nebo požadovanou izolaci|Rozměry a počet kusů, případně výkres|Barvu a místo dodání",
+    "mailSubject": "Poptávka sendvičových panelů",
+    "mailBody": "Dobrý den,\n\nposílám poptávku sendvičových panelů.\n\nTyp panelů (střešní / stěnové / fasádní):\nTloušťka / jádro:\nRozměry a počet kusů:\nBarva:\nMísto a termín dodání:\n\nFirma a kontakt:\n"
   },
   "Footer": {
-    "tagline": "Ochranné fólie v rolích pro sendvičové panely",
-    "otherSite": "Fólie na plechy a stavební povrchy"
+    "tagline": "Sendvičové panely pro střechy a fasády",
+    "otherSite": "Ochranné fólie BADESA"
   }
 }

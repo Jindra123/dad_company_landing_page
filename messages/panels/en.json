@@ -1,91 +1,103 @@
 {
   "Meta": {
-    "title": "Protective film for sandwich panels in rolls | BADESA",
-    "description": "Protective self-adhesive films in rolls for sandwich panel manufacturers. They protect the coated surface of roof, wall and facade panels during production, storage, transport and installation. BADESA, Zlín, Czech Republic, since 2001.",
-    "ogAlt": "BADESA – protective film for sandwich panels",
-    "siteName": "BADESA – films for sandwich panels"
+    "title": "Sandwich panels for roofs and facades | BADESA",
+    "description": "Roof, wall and facade sandwich panels with a PIR or mineral wool core. We help you choose and prepare a quote based on your project. BADESA s.r.o., Zlín, Czech Republic.",
+    "ogAlt": "BADESA – sandwich panels for roofs and facades",
+    "siteName": "BADESA – sandwich panels"
   },
   "Header": {
-    "films": "Panels",
-    "choice": "Choosing a film",
-    "lifecycle": "Process",
+    "films": "Products",
+    "choice": "Choosing a panel",
+    "lifecycle": "Delivery",
     "faq": "FAQ",
-    "cta": "Request a quote"
+    "cta": "Request panels"
   },
   "Hero": {
-    "eyebrow": "Films for sandwich panels · B2B in rolls",
-    "title1": "Protective film for sandwich panels",
-    "title2": "from the line to installation.",
-    "description": "We supply protective self-adhesive films in rolls to sandwich panel manufacturers and processors. The film protects the coated steel during cutting, stacking, transport and installation, so the panel arrives on site in the condition it left production.",
-    "primary": "Request a quote",
-    "secondary": "Which panels",
-    "fact1": "On the market since 2001",
-    "fact2": "Films in rolls for production lines",
-    "fact3": "We match the film to your coating",
-    "surfaceLabel": "Panel coating, no scratches"
+    "eyebrow": "Sandwich panels · supply for construction",
+    "title1": "Sandwich panels",
+    "title2": "for roofs and facades.",
+    "description": "We supply roof, wall and facade sandwich panels for halls, warehouses and commercial buildings. We help you choose the thickness, core and colour and prepare a quote based on your project.",
+    "primary": "Request panels",
+    "secondary": "Products",
+    "fact1": "In construction since 2001",
+    "fact2": "Panels to suit your project",
+    "fact3": "Quotes from your drawings",
+    "visualLabel": "Industrial hall clad with sandwich panels",
+    "surfaceLabel": "Lengths to your project",
+    "stackTitle": "Panel build-up",
+    "layer1": "Coated steel sheet",
+    "layer2": "PIR or mineral wool insulating core",
+    "layer3": "Inner sheet"
   },
   "Films": {
-    "eyebrow": "Which panels",
-    "title": "Films for roof, wall and facade panels",
-    "description": "Every panel gets damaged somewhere else. Roof panels when walked on and fixed, facade panels by a single scratch on the visible face. That is why we choose the film by panel type and surface.",
+    "eyebrow": "Products",
+    "title": "Roof, wall and facade sandwich panels",
+    "description": "Panels for insulated roofs and walls of halls, warehouses, production and commercial buildings. We choose the build-up by the insulation, fire resistance and look the building needs.",
     "roofTitle": "Roof panels",
-    "roofText": "Protects the coating of profiled roof panels during stacking, transport and installation, when people walk on them and fix them.",
-    "roofPoints": "Protection when walked on and fixed|Trapezoidal and flat profiles|In storage, in transit and on the roof",
-    "wallTitle": "Wall and facade panels",
-    "wallText": "Every scratch shows on a visible facade face. The film keeps the coating clean until the building is handed over.",
-    "wallPoints": "Flat and micro-profiled surfaces|Visible facade faces|Fewer repairs and complaints at handover",
-    "cutTitle": "Cutting and adjustments",
-    "cutText": "Do you cut panels to size or adjust them on site? The film protects the coating from swarf and abrasion during processing too.",
-    "cutPoints": "Cutting to size in production|Adjustments and openings on site|Protection from cutting swarf",
-    "note": "Not sure which film suits your panel?"
+    "roofText": "Panels with a trapezoidal profile for insulated roofs. The top profile stiffens the panel and helps drain water.",
+    "roofPoints": "Trapezoidal top sheet profile|PIR or mineral wool core|Halls, warehouses and agricultural buildings",
+    "wallTitle": "Wall panels",
+    "wallText": "A fast and solid building envelope. Wall panels form the outer cladding and the inner surface at the same time.",
+    "wallPoints": "External and internal walls|Dry installation|Production and storage buildings",
+    "facadeTitle": "Facade panels",
+    "facadeText": "For buildings where appearance matters. A flat or finely profiled surface gives the facade a clean, modern look.",
+    "facadePoints": "Flat and finely profiled surfaces|Clean facade appearance|Retail and office buildings",
+    "note": "Not sure which panel suits your building?",
+    "noteLink": "We will advise you"
   },
   "Choice": {
-    "eyebrow": "Choosing a film",
-    "title": "We choose the film to suit your panel",
-    "description": "There is no single film for every panel. Based on the coating, the profile and how long the panel will be outdoors, we recommend suitable parameters.",
+    "eyebrow": "Choosing a panel",
+    "title": "We help you choose the right panel",
+    "description": "The panel build-up affects insulation, fire resistance and the look of the building. We go through your project with you and recommend panels that match it.",
     "cta": "Get advice",
-    "item1Title": "Adhesion",
-    "item1Text": "The film must hold reliably during handling and come off after installation without adhesive residue. We choose it by coating type and texture.",
-    "item2Title": "UV resistance",
-    "item2Text": "Depends on how long the panel will stay outdoors with the film on, in storage and on site, before the film is removed.",
-    "item3Title": "Roll width",
-    "item3Text": "We choose the roll width to match the panel width and your production line, so the film goes on without unnecessary waste.",
-    "item4Title": "Film thickness",
-    "item4Text": "A thicker film copes better with rough handling, a thinner one adapts more easily to a profiled surface."
+    "item1Title": "Thickness and insulation",
+    "item1Text": "We choose the thickness by the required thermal insulation of the building and by the spacing of the supporting structure.",
+    "item2Title": "Insulating core",
+    "item2Text": "PIR for the best insulation at low weight, mineral wool where fire resistance is decisive.",
+    "item3Title": "Colour and surface",
+    "item3Text": "We match the colour and surface of the steel to the look of the building, from roof to facade.",
+    "item4Title": "Panel length",
+    "item4Text": "We plan panel lengths to your project, so there is as little cutting and waste on site as possible."
   },
   "Lifecycle": {
-    "title": "From the production line to the roof and facade",
-    "description": "Panels get damaged mostly where they are handled. That is why the film protects them at every stage up to installation.",
-    "step1Text": "The film goes on right at the production line. The coating is protected during cutting and packing.",
-    "step2Text": "Stacked panels do not rub against each other and no dust or dirt gets into the packs.",
-    "step3Text": "During loading, transport and unloading the film protects the coating against abrasion and scratches.",
-    "step4Text": "The film protects the panel during installation too. Remove it right after installation, at the latest within the time recommended by the panel or film manufacturer."
+    "eyebrow": "How it works",
+    "title": "From enquiry to the building site",
+    "description": "Tell us what you are building. We take care of choosing the panels, the quote and delivery.",
+    "step1Title": "Enquiry",
+    "step1Text": "Send a drawing, a panel list or just the dimensions and type of building.",
+    "step2Title": "Quote",
+    "step2Text": "We recommend suitable panels, calculate quantities and prepare a clear quote.",
+    "step3Title": "Production",
+    "step3Text": "Panels are made to order in the lengths and colour of your order.",
+    "step4Title": "Delivery",
+    "step4Text": "We agree the date and transport of the panels to your site."
   },
   "About": {
-    "p1": "BADESA s.r.o. has been on the Czech market since 2001. We supply protective self-adhesive films in rolls to manufacturers, processors and installers for whom a scratched panel means another complaint.",
-    "stat2Value": "Rolls",
-    "stat2Label": "for production lines"
+    "p1": "BADESA s.r.o. has been working in construction since 2001. Besides protective films we also supply sandwich panels for the roofs and facades of halls, warehouses and other buildings.",
+    "p2": "We do not sell blindly from a catalogue. We go through your project, recommend suitable panels and prepare a clear quote. You deal directly with someone who knows panels.",
+    "stat2Value": "Made to fit",
+    "stat2Label": "lengths to your project"
   },
   "Faq": {
     "eyebrow": "FAQ",
     "title": "Questions you ask most often",
-    "q1": "How long can the film stay on the panel?",
-    "a1": "It depends on the UV resistance of the film and on whether the panel is outdoors. We choose the film according to how long the panel will be in storage and on site. As a rule, remove it right after installation and do not leave it in the sun longer than the manufacturer recommends.",
-    "q2": "Will adhesive residue stay on the panel?",
-    "a2": "When the film is matched to the coating and is not removed too late, it peels off cleanly. That is why we ask about the coating type and how long the film should stay on the panel.",
-    "q3": "Is the film suitable for profiled roof panels?",
-    "a3": "Protective films are commonly used on flat, micro-profiled and trapezoidal surfaces. We recommend a suitable type based on the profile and coating of your panels.",
-    "q4": "What do you need to prepare a quote?",
-    "a4": "Panel and coating type, roll width, approximate consumption and how long the film should stay on the panel. Just call or write and we will work out the rest together."
+    "q1": "What do you need to price the panels?",
+    "a1": "Ideally a drawing or a panel list. The type of building, wall and roof dimensions, required thickness or insulation, colour and delivery location are enough too.",
+    "q2": "What is the difference between a PIR and a mineral wool core?",
+    "a2": "PIR insulates better at the same thickness and the panel is lighter. Mineral wool is non-combustible, so it is chosen where fire resistance requirements are higher. We help you choose based on your project.",
+    "q3": "Can you supply panels cut to length?",
+    "a3": "Sandwich panels are made to order, so you choose the length to suit your project. We check the maximum length based on the panel type and transport options.",
+    "q4": "How is the panel surface protected during transport and installation?",
+    "a4": "The coated surface is protected by a protective film, which you remove after installation. Protective films are our other field, so we know what to watch out for."
   },
   "Contact": {
-    "title": "Send us an enquiry for panel film",
-    "checklist": "Panel type (roof, wall, facade)|Coating type and texture|Roll width and approximate consumption|How long the panel will be outdoors with the film on",
-    "mailSubject": "Sandwich panel film enquiry",
-    "mailBody": "Hello,\n\nI would like a quote for protective film for sandwich panels.\n\nPanel type:\nCoating / surface:\nRoll width:\nConsumption:\nTime on panel / outdoors:\n\nCompany and contact:\n"
+    "title": "Send us an enquiry and we will prepare a quote",
+    "checklist": "Panel type (roof, wall, facade)|Thickness or required insulation|Dimensions and quantity, or a drawing|Colour and delivery location",
+    "mailSubject": "Sandwich panel enquiry",
+    "mailBody": "Hello,\n\nI would like a quote for sandwich panels.\n\nPanel type (roof / wall / facade):\nThickness / core:\nDimensions and quantity:\nColour:\nDelivery location and date:\n\nCompany and contact:\n"
   },
   "Footer": {
-    "tagline": "Protective films in rolls for sandwich panels",
-    "otherSite": "Films for sheets and construction surfaces"
+    "tagline": "Sandwich panels for roofs and facades",
+    "otherSite": "BADESA protective films"
   }
 }

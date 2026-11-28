@@ -39,7 +39,7 @@ services:
         name: Cache-Control
         value: public, max-age=31536000, immutable
 
-  # Web jen o fóliích na sendvičové panely – stejný kód, jiná varianta textů a sekcí.
+  # Web divize, která prodává sendvičové panely – stejný kód, jiná varianta textů a sekcí.
   - type: web
     name: badesa-panely
     runtime: static

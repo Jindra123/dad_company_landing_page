@@ -12,7 +12,7 @@ export default function Footer() {
     const home = `/${locale}/`;
     const year = new Date().getFullYear();
 
-    const links = navigation[variant].map((item) => ({ label: nav(item.key), href: `${home}#${item.anchor}` }));
+    const links = navigation.map((item) => ({ label: nav(item.key), href: `${home}#${item.anchor}` }));
 
     return (
         <footer className="on-dark bg-ink text-slate-300">
