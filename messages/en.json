@@ -37,6 +37,7 @@
     "panelsTitle": "Sandwich panels",
     "panelsText": "Protects the coated surface of roof and wall panels from the production line through cutting and handling to installation on site.",
     "panelsPoints": "Roof and wall panels|Protection during cutting and handling|In storage, in transit and on site",
+    "panelsLink": "We also sell sandwich panels",
     "roofTitle": "Roofing sheets",
     "roofText": "Guards the coating of trapezoidal sheets and metal roofing during roll forming, stacking, transport and installation.",
     "roofPoints": "Trapezoidal and corrugated sheets|Metal roof tiles and standing seam|Coated and galvanised surfaces",
@@ -85,6 +86,7 @@
   },
   "Footer": {
     "tagline": "Protective self-adhesive films in rolls for construction",
+    "otherSite": "Sandwich panel sales",
     "legal": "{name}, registered office {address}, Company ID {ico}, VAT ID {dic}, registered in the Commercial Register kept by the Regional Court in Brno, section {section}, insert {insert}.",
     "privacy": "Privacy policy",
     "rights": "All rights reserved.",

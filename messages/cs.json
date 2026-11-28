@@ -37,6 +37,7 @@
     "panelsTitle": "Sendvičové panely",
     "panelsText": "Chrání lakovaný povrch střešních i stěnových panelů od výrobní linky přes řezání a manipulaci až po montáž na stavbě.",
     "panelsPoints": "Střešní i stěnové panely|Ochrana při řezání a manipulaci|Na skladě, v kamionu i na stavbě",
+    "panelsLink": "Prodáváme i sendvičové panely",
     "roofTitle": "Střešní plechy",
     "roofText": "Hlídají lakování trapézových plechů a plechových krytin při profilování, stohování, dopravě i pokládce.",
     "roofPoints": "Trapézové a vlnité plechy|Plechové tašky a falcované krytiny|Lakované i pozinkované povrchy",
@@ -85,6 +86,7 @@
   },
   "Footer": {
     "tagline": "Ochranné samolepicí fólie v rolích pro stavebnictví",
+    "otherSite": "Prodej sendvičových panelů",
     "legal": "{name}, se sídlem {address}, IČO {ico}, DIČ {dic}, zapsaná v obchodním rejstříku vedeném Krajským soudem v Brně, oddíl {section}, vložka {insert}.",
     "privacy": "Ochrana osobních údajů",
     "rights": "Všechna práva vyhrazena.",

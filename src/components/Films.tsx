@@ -1,5 +1,5 @@
 import { ArrowUpRight, Check } from 'lucide-react';
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 
 import Reveal from '@/components/Reveal';
 import { anchors, filmSegments } from '@/config/site';
@@ -7,6 +7,7 @@ import { anchors, filmSegments } from '@/config/site';
 /** Karty oborů (web o fóliích) nebo sortimentu panelů (web o panelech). */
 export default function Films() {
     const t = useTranslations('Films');
+    const locale = useLocale();
 
     return (
         <section id={anchors.films} className="py-24 md:py-32">
@@ -59,6 +60,20 @@ export default function Films() {
                                             </li>
                                         ))}
                                     </ul>
+                                    {segment.link && (
+                                        <a
+                                            href={`${segment.link}${locale}/`}
+                                            className="group/link mt-6 inline-flex items-center gap-1 self-start py-1 text-sm font-bold text-film-700 hover:text-film-600"
+                                        >
+                                            {t(`${segment.key}Link`)}
+                                            <ArrowUpRight
+                                                size={16}
+                                                strokeWidth={2.5}
+                                                aria-hidden="true"
+                                                className="transition-transform group-hover/link:-translate-y-0.5 group-hover/link:translate-x-0.5"
+                                            />
+                                        </a>
+                                    )}
                                 </div>
                             </article>
                         </Reveal>

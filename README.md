@@ -11,7 +11,7 @@ Ze stejného kódu vznikají dva weby:
 | Web | Varianta | Texty |
 | --- | --- | --- |
 | www.badesa.cz – všechny obory | `main` (výchozí) | `messages/cs.json`, `messages/en.json` |
-| panely.badesa.cz – prodej sendvičových panelů | `panels` | navíc `messages/panels/*.json` (přepisují jen odlišné texty) |
+| www.panely.badesa.cz – prodej sendvičových panelů | `panels` | navíc `messages/panels/*.json` (přepisují jen odlišné texty) |
 
 Variantu určuje proměnná `NEXT_PUBLIC_SITE_VARIANT` při sestavení. Sekce, odkazy v menu a karty
 jednotlivých variant jsou v `src/config/site.ts`.
@@ -57,6 +57,7 @@ DNS u registrátora domény:
 | CNAME | `www` | `badesa-web.onrender.com` (přesnou adresu ukáže Render u služby) |
 | A | `@` (badesa.cz) | `216.24.57.1` |
 | CNAME | `panely` | `badesa-panely.onrender.com` (web o panelech, služba `badesa-panely`) |
+| CNAME | `www.panely` | `badesa-panely.onrender.com` (hlavní adresa webu o panelech) |
 
 Případné záznamy AAAA pro `@` a `www` smažte. HTTPS certifikát vystaví Render automaticky a
 `badesa.cz` přesměruje na `www.badesa.cz`. Záznamy MX pro e-mail nechte beze změny.

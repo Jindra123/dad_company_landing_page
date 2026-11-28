@@ -1,7 +1,7 @@
 /**
  * Ze stejného kódu se sestavují dva weby:
  *  - main   – www.badesa.cz: ochranné samolepicí fólie (všechny obory),
- *  - panels – panely.badesa.cz: divize, která prodává sendvičové panely.
+ *  - panels – www.panely.badesa.cz: divize, která prodává sendvičové panely.
  *
  * Variantu určuje proměnná NEXT_PUBLIC_SITE_VARIANT při sestavení (viz render.yaml).
  * Texty varianty panels jsou v messages/panels/*.json a přepisují jen to, co se liší.
@@ -11,7 +11,8 @@ export type SiteVariant = 'main' | 'panels';
 export const variant: SiteVariant = process.env.NEXT_PUBLIC_SITE_VARIANT === 'panels' ? 'panels' : 'main';
 
 export const mainSiteUrl = 'https://www.badesa.cz';
-export const panelsSiteUrl = 'https://panely.badesa.cz';
+// Hlavní adresa s www – Render pak panely.badesa.cz přesměruje sám a obě se počítají jako jedna doména.
+export const panelsSiteUrl = 'https://www.panely.badesa.cz';
 
 /** Kotvy sekcí (id v HTML), aby adresy odpovídaly obsahu webu. */
 export const anchors = {
@@ -41,9 +42,9 @@ export const navigation: { key: string; anchor: string }[] = {
  * Web o fóliích: kreslený povrch z globals.css, ze kterého se odlepuje fólie.
  * Web o panelech: fotka z public/panely/ (zdroj fotek viz README).
  */
-export const filmSegments: { key: string; surface?: string; photo?: string }[] = {
+export const filmSegments: { key: string; surface?: string; photo?: string; link?: string }[] = {
     main: [
-        { key: 'panels', surface: 'surface-sandwich' },
+        { key: 'panels', surface: 'surface-sandwich', link: `${panelsSiteUrl}/` },
         { key: 'roof', surface: 'surface-roof' },
         { key: 'build', surface: 'surface-build' },
     ],
@@ -53,5 +54,8 @@ export const filmSegments: { key: string; surface?: string; photo?: string }[] =
         { key: 'facade', photo: '/panely/fasada.jpg' },
     ],
 }[variant];
+
+/** Odkaz v patičce na druhý web firmy. */
+export const otherSiteUrl = variant === 'panels' ? mainSiteUrl : panelsSiteUrl;
 
 export const ogImage = variant === 'panels' ? '/og-panely.png' : '/og-image.png';

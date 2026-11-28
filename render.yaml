@@ -53,9 +53,10 @@ services:
       - key: NEXT_PUBLIC_SITE_VARIANT
         value: panels
       - key: NEXT_PUBLIC_SITE_URL
-        value: https://panely.badesa.cz
+        value: https://www.panely.badesa.cz
     domains:
-      - panely.badesa.cz
+      # Render k www.panely automaticky přidá panely.badesa.cz s přesměrováním na www.
+      - www.panely.badesa.cz
     routes:
       - type: redirect
         source: /

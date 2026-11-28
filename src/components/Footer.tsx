@@ -3,7 +3,7 @@ import { useLocale, useTranslations } from 'next-intl';
 
 import Logo from '@/components/Logo';
 import { address, company } from '@/config/company';
-import { mainSiteUrl, navigation, variant } from '@/config/site';
+import { navigation, otherSiteUrl } from '@/config/site';
 
 export default function Footer() {
     const t = useTranslations('Footer');
@@ -21,20 +21,18 @@ export default function Footer() {
                     <div>
                         <Logo light />
                         <p className="mt-3 text-sm">{t('tagline')}</p>
-                        {variant === 'panels' && (
-                            <a
-                                href={`${mainSiteUrl}/${locale}/`}
-                                className="group mt-3 inline-flex items-center gap-1 py-2 text-sm font-bold text-film-300 hover:text-white"
-                            >
-                                {t('otherSite')}
-                                <ArrowUpRight
-                                    size={14}
-                                    strokeWidth={2.5}
-                                    aria-hidden="true"
-                                    className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
-                                />
-                            </a>
-                        )}
+                        <a
+                            href={`${otherSiteUrl}/${locale}/`}
+                            className="group mt-3 inline-flex items-center gap-1 py-2 text-sm font-bold text-film-300 hover:text-white"
+                        >
+                            {t('otherSite')}
+                            <ArrowUpRight
+                                size={14}
+                                strokeWidth={2.5}
+                                aria-hidden="true"
+                                className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                            />
+                        </a>
                     </div>
                     <nav aria-label={t('nav')} className="flex flex-wrap gap-x-6 gap-y-1 text-sm font-semibold">
                         {links.map((link) => (
