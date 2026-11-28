@@ -6,6 +6,16 @@ střešní plechy a stavební povrchy (B2B).
 Next.js 16 (App Router, statický export), Tailwind CSS, next-intl (čeština a angličtina).
 Animace jsou v čistém CSS; obsah je vidět i bez JavaScriptu.
 
+Ze stejného kódu vznikají dva weby:
+
+| Web | Varianta | Texty |
+| --- | --- | --- |
+| www.badesa.cz – všechny obory | `main` (výchozí) | `messages/cs.json`, `messages/en.json` |
+| panely.badesa.cz – fólie na sendvičové panely | `panels` | navíc `messages/panels/*.json` (přepisují jen odlišné texty) |
+
+Variantu určuje proměnná `NEXT_PUBLIC_SITE_VARIANT` při sestavení. Sekce, odkazy v menu a karty
+jednotlivých variant jsou v `src/config/site.ts`.
+
 ## Spuštění
 
 ```bash
@@ -13,6 +23,9 @@ pnpm install
 pnpm dev      # vývoj na http://localhost:3000
 pnpm build    # statický web do složky out/
 pnpm start    # náhled složky out/ (port z proměnné PORT, výchozí 3000)
+
+# web o panelech (PowerShell: $env:NEXT_PUBLIC_SITE_VARIANT='panels'; pnpm build)
+NEXT_PUBLIC_SITE_VARIANT=panels pnpm build
 ```
 
 ## Kde co upravit
@@ -39,6 +52,7 @@ DNS u registrátora domény:
 | --- | --- | --- |
 | CNAME | `www` | `badesa-web.onrender.com` (přesnou adresu ukáže Render u služby) |
 | A | `@` (badesa.cz) | `216.24.57.1` |
+| CNAME | `panely` | `badesa-panely.onrender.com` (web o panelech, služba `badesa-panely`) |
 
 Případné záznamy AAAA pro `@` a `www` smažte. HTTPS certifikát vystaví Render automaticky a
 `badesa.cz` přesměruje na `www.badesa.cz`. Záznamy MX pro e-mail nechte beze změny.

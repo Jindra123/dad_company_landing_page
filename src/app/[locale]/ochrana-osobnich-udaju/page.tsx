@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 
 import { address, company } from '@/config/company';
+import { ogImage } from '@/config/site';
 
 interface PageProps {
     params: Promise<{ locale: string }>;
@@ -27,7 +28,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
             title: t('metaTitle'),
             description: t('description'),
             locale: locale === 'cs' ? 'cs_CZ' : 'en_US',
-            images: [{ url: '/og-image.png', width: 1200, height: 630 }],
+            images: [{ url: ogImage, width: 1200, height: 630 }],
         },
     };
 }

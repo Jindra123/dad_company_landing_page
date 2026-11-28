@@ -1,3 +1,5 @@
+import { mainSiteUrl, panelsSiteUrl, variant } from '@/config/site';
+
 /**
  * Údaje o společnosti na jednom místě.
  *
@@ -24,8 +26,8 @@ export const company = {
 
 export const address = `${company.street}, ${company.zip} ${company.city}`;
 
-/** Adresa webu bez koncového lomítka. Po pořízení vlastní domény nastavte NEXT_PUBLIC_SITE_URL. */
-export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL ?? 'https://dad-company-landing-page.onrender.com').replace(/\/$/, '');
+/** Adresa webu bez koncového lomítka (lze přepsat proměnnou NEXT_PUBLIC_SITE_URL). */
+export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL ?? (variant === 'panels' ? panelsSiteUrl : mainSiteUrl)).replace(/\/$/, '');
 
 export const phoneE164 = company.phone.replace(/\s+/g, '');
 export const phoneHref = company.phone ? `tel:${phoneE164}` : '';

@@ -90,7 +90,7 @@ export default function HeaderBar({ locale, home, links, cta, phone, navLabel, m
                     <Logo />
                 </a>
 
-                <nav aria-label={navLabel} className="hidden items-center gap-8 md:flex">
+                <nav aria-label={navLabel} className="hidden items-center gap-6 whitespace-nowrap lg:flex xl:gap-8">
                     {links.map((link) => (
                         <a
                             key={link.href}
@@ -109,20 +109,20 @@ export default function HeaderBar({ locale, home, links, cta, phone, navLabel, m
                         <a
                             href={phone.href}
                             aria-label={`${phone.action} ${phone.label}`}
-                            className="hidden items-center gap-2 text-sm font-bold text-ink transition-colors hover:text-film-700 lg:flex"
+                            className="hidden items-center gap-2 whitespace-nowrap text-sm font-bold text-ink transition-colors hover:text-film-700 xl:flex"
                         >
                             <Phone size={16} aria-hidden="true" className="text-film-600" />
                             {phone.label}
                         </a>
                     )}
-                    <a href={cta.href} className="btn-primary hidden !min-h-0 !px-5 !py-2.5 md:inline-flex">
+                    <a href={cta.href} className="btn-primary hidden whitespace-nowrap !min-h-0 !px-5 !py-2.5 md:inline-flex">
                         {cta.label}
                         <ArrowUpRight size={16} strokeWidth={2.5} aria-hidden="true" />
                     </a>
                     <button
                         ref={buttonRef}
                         type="button"
-                        className="flex h-11 w-11 items-center justify-center rounded-full border border-slate-200 bg-white text-ink md:hidden"
+                        className="flex h-11 w-11 items-center justify-center rounded-full border border-slate-200 bg-white text-ink lg:hidden"
                         aria-label={menuLabel}
                         aria-expanded={open}
                         aria-controls="mobile-menu"
@@ -135,7 +135,7 @@ export default function HeaderBar({ locale, home, links, cta, phone, navLabel, m
 
             <div
                 id="mobile-menu"
-                className={`grid transition-[grid-template-rows] duration-300 ease-out md:hidden ${open ? 'grid-rows-[1fr]' : 'grid-rows-[0fr]'}`}
+                className={`grid transition-[grid-template-rows] duration-300 ease-out lg:hidden ${open ? 'grid-rows-[1fr]' : 'grid-rows-[0fr]'}`}
                 inert={!open}
             >
                 <div className="overflow-hidden">

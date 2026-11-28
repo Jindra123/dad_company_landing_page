@@ -1,8 +1,9 @@
-import { ArrowUp } from 'lucide-react';
+import { ArrowUp, ArrowUpRight } from 'lucide-react';
 import { useLocale, useTranslations } from 'next-intl';
 
 import Logo from '@/components/Logo';
 import { address, company } from '@/config/company';
+import { mainSiteUrl, navigation, variant } from '@/config/site';
 
 export default function Footer() {
     const t = useTranslations('Footer');
@@ -11,12 +12,7 @@ export default function Footer() {
     const home = `/${locale}/`;
     const year = new Date().getFullYear();
 
-    const links = [
-        { label: nav('films'), href: `${home}#folie` },
-        { label: nav('lifecycle'), href: `${home}#ochrana` },
-        { label: nav('about'), href: `${home}#o-nas` },
-        { label: nav('contact'), href: `${home}#poptavka` },
-    ];
+    const links = navigation[variant].map((item) => ({ label: nav(item.key), href: `${home}#${item.anchor}` }));
 
     return (
         <footer className="on-dark bg-ink text-slate-300">
@@ -25,6 +21,20 @@ export default function Footer() {
                     <div>
                         <Logo light />
                         <p className="mt-3 text-sm">{t('tagline')}</p>
+                        {variant === 'panels' && (
+                            <a
+                                href={`${mainSiteUrl}/${locale}/`}
+                                className="group mt-3 inline-flex items-center gap-1 py-2 text-sm font-bold text-film-300 hover:text-white"
+                            >
+                                {t('otherSite')}
+                                <ArrowUpRight
+                                    size={14}
+                                    strokeWidth={2.5}
+                                    aria-hidden="true"
+                                    className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                                />
+                            </a>
+                        )}
                     </div>
                     <nav aria-label={t('nav')} className="flex flex-wrap gap-x-6 gap-y-1 text-sm font-semibold">
                         {links.map((link) => (

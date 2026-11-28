@@ -1,0 +1,91 @@
+{
+  "Meta": {
+    "title": "Protective film for sandwich panels in rolls | BADESA",
+    "description": "Protective self-adhesive films in rolls for sandwich panel manufacturers. They protect the coated surface of roof, wall and facade panels during production, storage, transport and installation. BADESA, Zlín, Czech Republic, since 2001.",
+    "ogAlt": "BADESA – protective film for sandwich panels",
+    "siteName": "BADESA – films for sandwich panels"
+  },
+  "Header": {
+    "films": "Panels",
+    "choice": "Choosing a film",
+    "lifecycle": "Process",
+    "faq": "FAQ",
+    "cta": "Request a quote"
+  },
+  "Hero": {
+    "eyebrow": "Films for sandwich panels · B2B in rolls",
+    "title1": "Protective film for sandwich panels",
+    "title2": "from the line to installation.",
+    "description": "We supply protective self-adhesive films in rolls to sandwich panel manufacturers and processors. The film protects the coated steel during cutting, stacking, transport and installation, so the panel arrives on site in the condition it left production.",
+    "primary": "Request a quote",
+    "secondary": "Which panels",
+    "fact1": "On the market since 2001",
+    "fact2": "Films in rolls for production lines",
+    "fact3": "We match the film to your coating",
+    "surfaceLabel": "Panel coating, no scratches"
+  },
+  "Films": {
+    "eyebrow": "Which panels",
+    "title": "Films for roof, wall and facade panels",
+    "description": "Every panel gets damaged somewhere else. Roof panels when walked on and fixed, facade panels by a single scratch on the visible face. That is why we choose the film by panel type and surface.",
+    "roofTitle": "Roof panels",
+    "roofText": "Protects the coating of profiled roof panels during stacking, transport and installation, when people walk on them and fix them.",
+    "roofPoints": "Protection when walked on and fixed|Trapezoidal and flat profiles|In storage, in transit and on the roof",
+    "wallTitle": "Wall and facade panels",
+    "wallText": "Every scratch shows on a visible facade face. The film keeps the coating clean until the building is handed over.",
+    "wallPoints": "Flat and micro-profiled surfaces|Visible facade faces|Fewer repairs and complaints at handover",
+    "cutTitle": "Cutting and adjustments",
+    "cutText": "Do you cut panels to size or adjust them on site? The film protects the coating from swarf and abrasion during processing too.",
+    "cutPoints": "Cutting to size in production|Adjustments and openings on site|Protection from cutting swarf",
+    "note": "Not sure which film suits your panel?"
+  },
+  "Choice": {
+    "eyebrow": "Choosing a film",
+    "title": "We choose the film to suit your panel",
+    "description": "There is no single film for every panel. Based on the coating, the profile and how long the panel will be outdoors, we recommend suitable parameters.",
+    "cta": "Get advice",
+    "item1Title": "Adhesion",
+    "item1Text": "The film must hold reliably during handling and come off after installation without adhesive residue. We choose it by coating type and texture.",
+    "item2Title": "UV resistance",
+    "item2Text": "Depends on how long the panel will stay outdoors with the film on, in storage and on site, before the film is removed.",
+    "item3Title": "Roll width",
+    "item3Text": "We choose the roll width to match the panel width and your production line, so the film goes on without unnecessary waste.",
+    "item4Title": "Film thickness",
+    "item4Text": "A thicker film copes better with rough handling, a thinner one adapts more easily to a profiled surface."
+  },
+  "Lifecycle": {
+    "title": "From the production line to the roof and facade",
+    "description": "Panels get damaged mostly where they are handled. That is why the film protects them at every stage up to installation.",
+    "step1Text": "The film goes on right at the production line. The coating is protected during cutting and packing.",
+    "step2Text": "Stacked panels do not rub against each other and no dust or dirt gets into the packs.",
+    "step3Text": "During loading, transport and unloading the film protects the coating against abrasion and scratches.",
+    "step4Text": "The film protects the panel during installation too. Remove it right after installation, at the latest within the time recommended by the panel or film manufacturer."
+  },
+  "About": {
+    "p1": "BADESA s.r.o. has been on the Czech market since 2001. We supply protective self-adhesive films in rolls to manufacturers, processors and installers for whom a scratched panel means another complaint.",
+    "stat2Value": "Rolls",
+    "stat2Label": "for production lines"
+  },
+  "Faq": {
+    "eyebrow": "FAQ",
+    "title": "Questions you ask most often",
+    "q1": "How long can the film stay on the panel?",
+    "a1": "It depends on the UV resistance of the film and on whether the panel is outdoors. We choose the film according to how long the panel will be in storage and on site. As a rule, remove it right after installation and do not leave it in the sun longer than the manufacturer recommends.",
+    "q2": "Will adhesive residue stay on the panel?",
+    "a2": "When the film is matched to the coating and is not removed too late, it peels off cleanly. That is why we ask about the coating type and how long the film should stay on the panel.",
+    "q3": "Is the film suitable for profiled roof panels?",
+    "a3": "Protective films are commonly used on flat, micro-profiled and trapezoidal surfaces. We recommend a suitable type based on the profile and coating of your panels.",
+    "q4": "What do you need to prepare a quote?",
+    "a4": "Panel and coating type, roll width, approximate consumption and how long the film should stay on the panel. Just call or write and we will work out the rest together."
+  },
+  "Contact": {
+    "title": "Send us an enquiry for panel film",
+    "checklist": "Panel type (roof, wall, facade)|Coating type and texture|Roll width and approximate consumption|How long the panel will be outdoors with the film on",
+    "mailSubject": "Sandwich panel film enquiry",
+    "mailBody": "Hello,\n\nI would like a quote for protective film for sandwich panels.\n\nPanel type:\nCoating / surface:\nRoll width:\nConsumption:\nTime on panel / outdoors:\n\nCompany and contact:\n"
+  },
+  "Footer": {
+    "tagline": "Protective films in rolls for sandwich panels",
+    "otherSite": "Films for sheets and construction surfaces"
+  }
+}

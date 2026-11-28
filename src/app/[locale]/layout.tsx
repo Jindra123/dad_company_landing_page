@@ -11,6 +11,7 @@ import Footer from '@/components/Footer';
 import Header from '@/components/Header';
 import { REVEAL_SCRIPT } from '@/components/Reveal';
 import { company, phoneE164, siteUrl } from '@/config/company';
+import { filmSegments, mainSiteUrl, ogImage, variant } from '@/config/site';
 import { routing } from '@/i18n/routing';
 
 const manrope = Manrope({
@@ -55,9 +56,9 @@ export async function generateMetadata({ params }: LayoutProps): Promise<Metadat
             description: t('description'),
             locale: locale === 'cs' ? 'cs_CZ' : 'en_US',
             alternateLocale: locale === 'cs' ? 'en_US' : 'cs_CZ',
-            images: [{ url: '/og-image.png', width: 1200, height: 630, alt: t('ogAlt') }],
+            images: [{ url: ogImage, width: 1200, height: 630, alt: t('ogAlt') }],
         },
-        twitter: { card: 'summary_large_image', images: ['/og-image.png'] },
+        twitter: { card: 'summary_large_image', images: [ogImage] },
     };
 }
 
@@ -68,18 +69,20 @@ export default async function LocaleLayout({ children, params }: LayoutProps) {
     const t = await getTranslations({ locale, namespace: 'Header' });
     const meta = await getTranslations({ locale, namespace: 'Meta' });
     const films = await getTranslations({ locale, namespace: 'Films' });
+    // Firma je jedna – oba weby odkazují na stejnou organizaci na hlavním webu.
+    const organizationId = `${mainSiteUrl}/#organization`;
 
     const jsonLd = {
         '@context': 'https://schema.org',
         '@graph': [
             {
                 '@type': 'Organization',
-                '@id': `${siteUrl}/#organization`,
+                '@id': organizationId,
                 name: company.name,
                 legalName: company.name,
                 alternateName: company.brand,
-                url: `${siteUrl}/cs/`,
-                description: meta('description'),
+                url: `${mainSiteUrl}/cs/`,
+                ...(variant === 'main' && { description: meta('description') }),
                 foundingDate: String(company.founded),
                 vatID: company.dic,
                 taxID: company.dic,
@@ -91,7 +94,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps) {
                     addressLocality: company.city,
                     addressCountry: company.country,
                 },
-                knowsAbout: [films('panelsTitle'), films('roofTitle'), films('buildTitle')],
+                knowsAbout: filmSegments[variant].map((segment) => films(`${segment.key}Title`)),
                 contactPoint: {
                     '@type': 'ContactPoint',
                     contactType: 'sales',
@@ -104,9 +107,9 @@ export default async function LocaleLayout({ children, params }: LayoutProps) {
                 '@type': 'WebSite',
                 '@id': `${siteUrl}/#website`,
                 url: `${siteUrl}/cs/`,
-                name: company.name,
+                name: variant === 'panels' ? meta('siteName') : company.name,
                 inLanguage: locale,
-                publisher: { '@id': `${siteUrl}/#organization` },
+                publisher: { '@id': organizationId },
             },
         ],
     };

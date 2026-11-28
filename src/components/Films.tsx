@@ -2,15 +2,11 @@ import { ArrowUpRight, Check } from 'lucide-react';
 import { useTranslations } from 'next-intl';
 
 import Reveal from '@/components/Reveal';
-
-const segments = [
-    { key: 'panels', surface: 'surface-sandwich' },
-    { key: 'roof', surface: 'surface-roof' },
-    { key: 'build', surface: 'surface-build' },
-] as const;
+import { filmSegments, variant } from '@/config/site';
 
 export default function Films() {
     const t = useTranslations('Films');
+    const segments = filmSegments[variant];
 
     return (
         <section id="folie" className="py-24 md:py-32">
