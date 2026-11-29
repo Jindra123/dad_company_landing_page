@@ -1,7 +1,7 @@
 {
   "Meta": {
     "title": "Sandwich panels for roofs and facades | BADESA",
-    "description": "Roof, wall and facade sandwich panels with a PIR or mineral wool core. We help you choose and prepare a quote based on your project. BADESA s.r.o., Zlín, Czech Republic.",
+    "description": "Roof, wall and facade sandwich panels with a PUR, PIR or mineral wool core. We help you choose and prepare a quote based on your project. BADESA s.r.o., Zlín, Czech Republic.",
     "ogAlt": "BADESA – sandwich panels for roofs and facades",
     "siteName": "BADESA – sandwich panels"
   },
@@ -16,7 +16,7 @@
     "eyebrow": "Sandwich panels · supply for construction",
     "title1": "Sandwich panels",
     "title2": "for roofs and facades.",
-    "description": "We supply roof, wall and facade sandwich panels for halls, warehouses and commercial buildings. We help you choose the thickness, core and colour and prepare a quote based on your project.",
+    "description": "We supply roof, wall and facade sandwich panels with PUR, PIR and mineral wool cores for halls, warehouses and commercial buildings. We help you choose the thickness, core and colour and prepare a quote based on your project.",
     "primary": "Request panels",
     "secondary": "Products",
     "fact1": "In construction since 2001",
@@ -26,7 +26,7 @@
     "surfaceLabel": "Lengths to your project",
     "stackTitle": "Panel build-up",
     "layer1": "Coated steel sheet",
-    "layer2": "PIR or mineral wool insulating core",
+    "layer2": "PUR, PIR or mineral wool insulating core",
     "layer3": "Inner sheet"
   },
   "Films": {
@@ -35,7 +35,7 @@
     "description": "Panels for insulated roofs and walls of halls, warehouses, production and commercial buildings. We choose the build-up by the insulation, fire resistance and look the building needs.",
     "roofTitle": "Roof panels",
     "roofText": "Panels with a trapezoidal profile for insulated roofs. The top profile stiffens the panel and helps drain water.",
-    "roofPoints": "Trapezoidal top sheet profile|PIR or mineral wool core|Halls, warehouses and agricultural buildings",
+    "roofPoints": "Trapezoidal top sheet profile|PUR, PIR or mineral wool core|Halls, warehouses and agricultural buildings",
     "wallTitle": "Wall panels",
     "wallText": "A fast and solid building envelope. Wall panels form the outer cladding and the inner surface at the same time.",
     "wallPoints": "External and internal walls|Dry installation|Production and storage buildings",
@@ -53,7 +53,7 @@
     "item1Title": "Thickness and insulation",
     "item1Text": "We choose the thickness by the required thermal insulation of the building and by the spacing of the supporting structure.",
     "item2Title": "Insulating core",
-    "item2Text": "PIR for the best insulation at low weight, mineral wool where fire resistance is decisive.",
+    "item2Text": "PUR and PIR for excellent insulation at low weight, mineral wool where fire resistance is decisive.",
     "item3Title": "Colour and surface",
     "item3Text": "We match the colour and surface of the steel to the look of the building, from roof to facade.",
     "item4Title": "Panel length",
@@ -83,8 +83,8 @@
     "title": "Questions you ask most often",
     "q1": "What do you need to price the panels?",
     "a1": "Ideally a drawing or a panel list. The type of building, wall and roof dimensions, required thickness or insulation, colour and delivery location are enough too.",
-    "q2": "What is the difference between a PIR and a mineral wool core?",
-    "a2": "PIR insulates better at the same thickness and the panel is lighter. Mineral wool is non-combustible, so it is chosen where fire resistance requirements are higher. We help you choose based on your project.",
+    "q2": "What is the difference between PUR, PIR and mineral wool cores?",
+    "a2": "PUR and PIR insulate very well even at a small thickness and the panel is light. PIR also performs better in a fire than PUR. Mineral wool is non-combustible, so it is chosen where fire resistance requirements are highest. We help you choose based on your project.",
     "q3": "Can you supply panels cut to length?",
     "a3": "Sandwich panels are made to order, so you choose the length to suit your project. We check the maximum length based on the panel type and transport options.",
     "q4": "How is the panel surface protected during transport and installation?",

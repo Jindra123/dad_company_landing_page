@@ -55,6 +55,8 @@ export default function HeaderBar({ locale, home, links, cta, phone, navLabel, m
     }, [open]);
 
     const close = () => setOpen(false);
+    // S pěti a více odkazy v menu (web o panelech) je v hlavičce méně místa: menší logo, telefon až na širokém displeji.
+    const roomy = links.length <= 4;
 
     const switcher = (
         <div role="group" aria-label={languageLabel} className="flex items-center rounded-full border border-slate-200 bg-white/80 p-0.5">
@@ -87,7 +89,7 @@ export default function HeaderBar({ locale, home, links, cta, phone, navLabel, m
         >
             <div className="container-page flex h-[4.5rem] items-center justify-between">
                 <a href={home} onClick={close} className="shrink-0">
-                    <Logo className="h-[18px] w-auto sm:h-5 xl:h-6" />
+                    <Logo className={`h-[18px] w-auto sm:h-5 ${roomy ? 'xl:h-6' : ''}`} />
                 </a>
 
                 <nav aria-label={navLabel} className="hidden items-center gap-6 whitespace-nowrap lg:flex xl:gap-8">
@@ -109,7 +111,9 @@ export default function HeaderBar({ locale, home, links, cta, phone, navLabel, m
                         <a
                             href={phone.href}
                             aria-label={`${phone.action} ${phone.label}`}
-                            className="hidden items-center gap-2 whitespace-nowrap text-sm font-bold text-ink transition-colors hover:text-film-700 xl:flex"
+                            className={`hidden items-center gap-2 whitespace-nowrap text-sm font-bold text-ink transition-colors hover:text-film-700 ${
+                                roomy ? 'xl:flex' : '2xl:flex'
+                            }`}
                         >
                             <Phone size={16} aria-hidden="true" className="text-film-600" />
                             {phone.label}

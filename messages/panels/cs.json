@@ -1,7 +1,7 @@
 {
   "Meta": {
     "title": "Sendvičové panely pro střechy a fasády | BADESA",
-    "description": "Prodej střešních, stěnových a fasádních sendvičových panelů s jádrem PIR nebo z minerální vaty. Pomůžeme s výběrem a připravíme nabídku podle vašeho projektu. BADESA s.r.o., Zlín.",
+    "description": "Prodej střešních, stěnových a fasádních sendvičových panelů s jádrem PUR, PIR nebo z minerální vaty. Pomůžeme s výběrem a připravíme nabídku podle vašeho projektu. BADESA s.r.o., Zlín.",
     "ogAlt": "BADESA – sendvičové panely pro střechy a fasády",
     "siteName": "BADESA – sendvičové panely"
   },
@@ -16,7 +16,7 @@
     "eyebrow": "Sendvičové panely · prodej pro stavby",
     "title1": "Sendvičové panely",
     "title2": "pro střechy a fasády.",
-    "description": "Dodáváme střešní, stěnové a fasádní sendvičové panely pro haly, sklady i komerční stavby. Pomůžeme vybrat tloušťku, jádro i barvu a připravíme nabídku podle vašeho projektu.",
+    "description": "Dodáváme střešní, stěnové a fasádní sendvičové panely s jádrem PUR, PIR i z minerální vaty pro haly, sklady i komerční stavby. Pomůžeme vybrat tloušťku, jádro i barvu a připravíme nabídku podle vašeho projektu.",
     "primary": "Poptat panely",
     "secondary": "Sortiment",
     "fact1": "Ve stavebnictví od roku 2001",
@@ -26,7 +26,7 @@
     "surfaceLabel": "Délky podle projektu",
     "stackTitle": "Skladba panelu",
     "layer1": "Lakovaný ocelový plech",
-    "layer2": "Izolační jádro PIR nebo minerální vata",
+    "layer2": "Izolační jádro PUR, PIR nebo minerální vata",
     "layer3": "Vnitřní plech"
   },
   "Films": {
@@ -35,7 +35,7 @@
     "description": "Panely pro zateplené střechy a stěny hal, skladů, výrobních i komerčních objektů. Skladbu volíme podle izolace, požární odolnosti a vzhledu, který stavba potřebuje.",
     "roofTitle": "Střešní panely",
     "roofText": "Panely s trapézovým profilem pro zateplené střechy. Vrchní profil zpevňuje panel a pomáhá odvádět vodu.",
-    "roofPoints": "Trapézový profil vrchního plechu|Jádro PIR nebo minerální vata|Haly, sklady a zemědělské stavby",
+    "roofPoints": "Trapézový profil vrchního plechu|Jádro PUR, PIR nebo minerální vata|Haly, sklady a zemědělské stavby",
     "wallTitle": "Stěnové panely",
     "wallText": "Rychlá a pevná obálka budovy. Stěnové panely tvoří vnější plášť i vnitřní povrch zároveň.",
     "wallPoints": "Obvodové i vnitřní stěny|Montáž bez mokrých procesů|Výrobní a skladové objekty",
@@ -53,7 +53,7 @@
     "item1Title": "Tloušťka a izolace",
     "item1Text": "Tloušťku volíme podle požadované tepelné izolace stavby a podle vzdálenosti mezi nosnými prvky.",
     "item2Title": "Izolační jádro",
-    "item2Text": "PIR pro nejlepší izolaci při nízké hmotnosti, minerální vata tam, kde rozhoduje požární odolnost.",
+    "item2Text": "PUR a PIR pro výbornou izolaci při nízké hmotnosti, minerální vata tam, kde rozhoduje požární odolnost.",
     "item3Title": "Barva a povrch",
     "item3Text": "Odstín a povrch plechu sladíme se vzhledem stavby, od střechy po fasádu.",
     "item4Title": "Délka panelů",
@@ -83,8 +83,8 @@
     "title": "Na co se ptáte nejčastěji",
     "q1": "Co potřebujete k nacenění panelů?",
     "a1": "Ideálně výkres nebo výpis panelů. Stačí ale i typ stavby, rozměry stěn a střechy, požadovaná tloušťka nebo izolace, barva a místo dodání.",
-    "q2": "Jaký je rozdíl mezi jádrem PIR a minerální vatou?",
-    "a2": "PIR lépe izoluje při stejné tloušťce a panel je lehčí. Minerální vata je nehořlavá, proto se volí tam, kde jsou vyšší požadavky na požární odolnost. Pomůžeme vybrat podle projektu.",
+    "q2": "Jaký je rozdíl mezi jádrem PUR, PIR a minerální vatou?",
+    "a2": "PUR i PIR výborně izolují už při malé tloušťce a panel je lehký. PIR se navíc lépe chová při požáru než PUR. Minerální vata je nehořlavá, proto se volí tam, kde jsou nejvyšší požadavky na požární odolnost. Pomůžeme vybrat podle projektu.",
     "q3": "Dodáte panely v délce na míru?",
     "a3": "Sendvičové panely se vyrábějí na zakázku, délku proto volíte podle projektu. Maximální délku ověříme podle typu panelu a možností dopravy.",
     "q4": "Jak je chráněný povrch panelů při dopravě a montáži?",
