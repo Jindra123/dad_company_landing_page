@@ -20,7 +20,7 @@ export const company = {
     registrySection: 'C',
     registryInsert: '39173',
 
-    email: 'domin@post.cz' as string,
+    email: 'badesa@post.cz' as string,
     phone: '+420 607 262 323' as string,
 } as const;
 

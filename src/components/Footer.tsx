@@ -19,7 +19,7 @@ export default function Footer() {
             <div className="container-page py-14">
                 <div className="flex flex-col gap-8 md:flex-row md:items-center md:justify-between">
                     <div>
-                        <Logo light />
+                        <Logo light full className="h-auto w-56 sm:w-64" />
                         <p className="mt-3 text-sm">{t('tagline')}</p>
                         <a
                             href={`${otherSiteUrl}/${locale}/`}

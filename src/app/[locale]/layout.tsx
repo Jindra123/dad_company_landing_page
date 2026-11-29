@@ -82,6 +82,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps) {
                 legalName: company.name,
                 alternateName: company.brand,
                 url: `${mainSiteUrl}/cs/`,
+                logo: `${mainSiteUrl}/brand/badesa-mark.png`,
                 ...(variant === 'main' && { description: meta('description') }),
                 foundingDate: String(company.founded),
                 vatID: company.dic,

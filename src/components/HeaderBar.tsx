@@ -86,8 +86,8 @@ export default function HeaderBar({ locale, home, links, cta, phone, navLabel, m
             }`}
         >
             <div className="container-page flex h-[4.5rem] items-center justify-between">
-                <a href={home} aria-label="BADESA" onClick={close}>
-                    <Logo />
+                <a href={home} onClick={close} className="shrink-0">
+                    <Logo className="h-[18px] w-auto sm:h-5 xl:h-6" />
                 </a>
 
                 <nav aria-label={navLabel} className="hidden items-center gap-6 whitespace-nowrap lg:flex xl:gap-8">
