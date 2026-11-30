@@ -19,7 +19,6 @@
     "description": "We supply roof, wall and facade sandwich panels with PUR, PIR and mineral wool cores for halls, warehouses and commercial buildings. We help you choose the thickness, core and colour and prepare a quote based on your project.",
     "primary": "Request panels",
     "secondary": "Products",
-    "fact1": "In construction since 2001",
     "fact2": "Panels to suit your project",
     "fact3": "Quotes from your drawings",
     "visualLabel": "Industrial hall clad with sandwich panels",
@@ -73,7 +72,7 @@
     "step4Text": "We agree the date and transport of the panels to your site."
   },
   "About": {
-    "p1": "BADESA s.r.o. has been working in construction since 2001. Besides protective films we also supply sandwich panels for the roofs and facades of halls, warehouses and other buildings.",
+    "p1": "BADESA s.r.o. has been on the Czech market since 2001. Besides protective films we also supply sandwich panels for the roofs and facades of halls, warehouses and other buildings.",
     "p2": "We do not sell blindly from a catalogue. We go through your project, recommend suitable panels and prepare a clear quote. You deal directly with someone who knows panels.",
     "stat2Value": "Made to fit",
     "stat2Label": "lengths to your project"
