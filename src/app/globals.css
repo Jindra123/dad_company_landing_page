@@ -232,39 +232,18 @@
     linear-gradient(120deg, #e4e8ed 0%, #c7ced6 30%, #eef1f4 55%, #bfc7d0 80%, #dfe4e9 100%);
 }
 
-/* Řez sendvičovým panelem: plech, PIR jádro, plech */
-.surface-sandwich {
-  background:
-    linear-gradient(180deg, transparent 0 66%, #b9c1ca 66% 70%, #d6dce2 70%),
-    linear-gradient(180deg, transparent 0 26%, #c9d0d8 26% 29%, #f0d57a 29% 66%, transparent 66%),
-    repeating-linear-gradient(90deg, #e9edf1 0 22px, #c9d0d8 22px 26px, #f4f6f8 26px 30px, #dde2e7 30px 52px);
-}
-
-/* Trapézový střešní plech v barvě antracit */
-.surface-roof {
-  background:
-    repeating-linear-gradient(90deg,
-      #3d434c 0 22px,
-      #5b636e 22px 28px,
-      #7a838f 28px 34px,
-      #4a515b 34px 40px,
-      #2e333a 40px 50px);
-}
-
-/* Stavba: prosklená fasáda v rámech */
-.surface-build {
-  background:
-    linear-gradient(90deg, #64748b 0 6px, transparent 6px) 0 0 / 33.333% 100%,
-    linear-gradient(180deg, #64748b 0 6px, transparent 6px) 0 0 / 100% 50%,
-    linear-gradient(115deg, transparent 30%, rgba(255, 255, 255, 0.6) 38%, transparent 46%),
-    linear-gradient(115deg, transparent 56%, rgba(255, 255, 255, 0.35) 60%, transparent 64%),
-    linear-gradient(160deg, #cfe7ee 0%, #9ccad6 100%);
-}
-
 .film {
   background:
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='84'%3E%3Ctext x='8' y='30' font-family='Arial,sans-serif' font-size='13' font-weight='700' letter-spacing='3' fill='white' fill-opacity='0.22'%3EBADESA%3C/text%3E%3Ctext x='82' y='72' font-family='Arial,sans-serif' font-size='13' font-weight='700' letter-spacing='3' fill='white' fill-opacity='0.22'%3EBADESA%3C/text%3E%3C/svg%3E"),
     linear-gradient(135deg, rgba(27, 84, 217, 0.84) 0%, rgba(79, 141, 251, 0.68) 100%);
+}
+
+/* Průsvitná fólie přes fotku na kartách: fotka je vidět, fólie jen jemně tónuje. */
+.film-clear {
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='84'%3E%3Ctext x='8' y='30' font-family='Arial,sans-serif' font-size='13' font-weight='700' letter-spacing='3' fill='white' fill-opacity='0.5'%3EBADESA%3C/text%3E%3Ctext x='82' y='72' font-family='Arial,sans-serif' font-size='13' font-weight='700' letter-spacing='3' fill='white' fill-opacity='0.5'%3EBADESA%3C/text%3E%3C/svg%3E"),
+    linear-gradient(135deg, rgba(27, 84, 217, 0.42) 0%, rgba(79, 141, 251, 0.26) 100%);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.25);
 }
 
 .film-back {

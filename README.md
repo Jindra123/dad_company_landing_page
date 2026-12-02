@@ -18,7 +18,9 @@ jednotlivých variant jsou v `src/config/site.ts`.
 
 Fotky webu o panelech (`public/panely/`) jsou zatím ilustrační z [Pexels](https://www.pexels.com/license/)
 (licence dovoluje komerční použití bez uvedení autora): hala 20170984, střecha 18275847,
-stěna 35414718, fasáda 34583793. Nahraďte je vlastními fotkami se stejným názvem souboru.
+stěna 35414718, fasáda 34583793. Web o fóliích používá na kartách fotky stěny a střechy z `public/panely/`
+a interiér `public/folie/stavba.jpg` (Pexels 7031616); náhled pro sdílení `public/og-image.png` je složený
+z fotky střechy (Pexels 18275847). Nahraďte je vlastními fotkami se stejným názvem souboru.
 
 ## Spuštění
 

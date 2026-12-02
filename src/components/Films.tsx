@@ -23,27 +23,25 @@ export default function Films() {
                         <Reveal key={segment.key} delay={index * 0.1} className="h-full">
                             <article className="group flex h-full flex-col overflow-hidden rounded-3xl border border-slate-200 bg-white transition-all duration-300 motion-safe:hover:-translate-y-1.5 hover:border-film-200 hover:shadow-xl hover:shadow-film-900/10">
                                 <div className="relative h-48 overflow-hidden" aria-hidden="true">
-                                    {segment.photo ? (
-                                        <>
-                                            {/* eslint-disable-next-line @next/next/no-img-element -- statický export */}
-                                            <img
-                                                src={segment.photo}
-                                                alt=""
-                                                width={900}
-                                                height={600}
-                                                loading="lazy"
-                                                decoding="async"
-                                                className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 ease-out motion-safe:group-hover:scale-105"
-                                            />
-                                            <div className="absolute inset-0 bg-gradient-to-t from-ink/30 to-transparent" />
-                                        </>
-                                    ) : (
-                                        <div className={`peel peel-card absolute inset-0 ${segment.surface}`}>
-                                            <div className="peel-film film absolute inset-0" />
+                                    {/* eslint-disable-next-line @next/next/no-img-element -- statický export */}
+                                    <img
+                                        src={segment.photo}
+                                        alt=""
+                                        width={900}
+                                        height={600}
+                                        loading="lazy"
+                                        decoding="async"
+                                        className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 ease-out motion-safe:group-hover:scale-105"
+                                    />
+                                    {segment.peel ? (
+                                        <div className="peel peel-card absolute inset-0">
+                                            <div className="peel-film film-clear absolute inset-0" />
                                             <div className="peel-corner absolute right-0 top-0 drop-shadow-[-8px_10px_10px_rgba(10,18,34,0.3)]">
                                                 <div className="film-back h-full w-full rounded-bl-xl [clip-path:polygon(0_0,100%_100%,0_100%)]" />
                                             </div>
                                         </div>
+                                    ) : (
+                                        <div className="absolute inset-0 bg-gradient-to-t from-ink/30 to-transparent" />
                                     )}
                                     <span className="absolute left-5 top-5 flex h-9 w-9 items-center justify-center rounded-full bg-white text-sm font-extrabold text-ink shadow-md">
                                         0{index + 1}

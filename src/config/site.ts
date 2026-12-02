@@ -38,15 +38,15 @@ export const navigation: { key: string; anchor: string }[] = {
 }[variant];
 
 /**
- * Karty v sekci Films: klíč textu a obrázek.
- * Web o fóliích: kreslený povrch z globals.css, ze kterého se odlepuje fólie.
- * Web o panelech: fotka z public/panely/ (zdroj fotek viz README).
+ * Karty v sekci Films: klíč textu a fotka (zdroj fotek viz README).
+ * Web o fóliích: přes fotku se při zobrazení odlepí ochranná fólie (peel).
+ * Web o panelech: jen fotka.
  */
-export const filmSegments: { key: string; surface?: string; photo?: string; link?: string }[] = {
+export const filmSegments: { key: string; photo: string; peel?: boolean; link?: string }[] = {
     main: [
-        { key: 'panels', surface: 'surface-sandwich', link: `${panelsSiteUrl}/` },
-        { key: 'roof', surface: 'surface-roof' },
-        { key: 'build', surface: 'surface-build' },
+        { key: 'panels', photo: '/panely/stena.jpg', peel: true, link: `${panelsSiteUrl}/` },
+        { key: 'roof', photo: '/panely/strecha.jpg', peel: true },
+        { key: 'build', photo: '/folie/stavba.jpg', peel: true },
     ],
     panels: [
         { key: 'roof', photo: '/panely/strecha.jpg' },
